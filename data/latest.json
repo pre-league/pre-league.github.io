@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-11-30T19:19:52.642Z",
+  "lastAttemptAt": "2026-12-01T10:57:06.140Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -870,6 +870,70 @@
         }
       ],
       "transactions": [
+        {
+          "id": 24424008,
+          "teamId": 15016,
+          "gameweek": 13,
+          "playerInId": 149,
+          "playerOutId": 358,
+          "playerIn": "Colwill",
+          "playerOut": "Kerkez",
+          "playerInPhotoCode": 460028,
+          "playerOutPhotoCode": 544877,
+          "playerInDraftRank": 346,
+          "playerOutDraftRank": 157,
+          "playerInPoints": 21,
+          "playerOutPoints": 34,
+          "kind": "Free agent"
+        },
+        {
+          "id": 24399934,
+          "teamId": 15016,
+          "gameweek": 13,
+          "playerInId": 428,
+          "playerOutId": 67,
+          "playerIn": "Cunha",
+          "playerOut": "Rayan",
+          "playerInPhotoCode": 430871,
+          "playerOutPhotoCode": 499604,
+          "playerInDraftRank": 13,
+          "playerOutDraftRank": 48,
+          "playerInPoints": 47,
+          "playerOutPoints": 35,
+          "kind": "Free agent"
+        },
+        {
+          "id": 24399068,
+          "teamId": 17374,
+          "gameweek": 13,
+          "playerInId": 357,
+          "playerOutId": 580,
+          "playerIn": "Frimpong",
+          "playerOut": "Araujo",
+          "playerInPhotoCode": 216094,
+          "playerOutPhotoCode": 445087,
+          "playerInDraftRank": 175,
+          "playerOutDraftRank": 233,
+          "playerInPoints": 5,
+          "playerOutPoints": 51,
+          "kind": "Free agent"
+        },
+        {
+          "id": 24398797,
+          "teamId": 17374,
+          "gameweek": 13,
+          "playerInId": 156,
+          "playerOutId": 86,
+          "playerIn": "Neto",
+          "playerOut": "Lewis-Potter",
+          "playerInPhotoCode": 247632,
+          "playerOutPhotoCode": 249231,
+          "playerInDraftRank": 39,
+          "playerOutDraftRank": 137,
+          "playerInPoints": 51,
+          "playerOutPoints": 58,
+          "kind": "Free agent"
+        },
         {
           "id": 24365022,
           "teamId": 15016,
@@ -2807,7 +2871,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-11-30T19:19:52.642Z",
+      "updatedAt": "2026-12-01T10:57:06.140Z",
       "source": "api",
       "stale": false,
       "gameweek": 12,
@@ -4813,7 +4877,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-11-30T19:19:52.642Z",
+      "updatedAt": "2026-12-01T10:57:06.140Z",
       "source": "api",
       "stale": false,
       "gameweek": 12,
@@ -6697,7 +6761,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-11-30T19:19:52.642Z",
+      "updatedAt": "2026-12-01T10:57:06.140Z",
       "source": "api",
       "stale": false,
       "gameweek": 12,
@@ -8230,7 +8294,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-11-30T19:19:52.642Z",
+      "updatedAt": "2026-12-01T10:57:06.140Z",
       "source": "api",
       "stale": false,
       "gameweek": 12,
@@ -8238,6 +8302,7 @@
     }
   },
   "history": [
+    "2026-12-01",
     "2026-11-30",
     "2026-11-29",
     "2026-11-28",
@@ -8642,7 +8707,7 @@
     },
     "12": {
       "A": {
-        "updatedAt": "2026-11-30T19:19:52.642Z",
+        "updatedAt": "2026-12-01T10:57:06.140Z",
         "teams": [
           {
             "id": 157661,
@@ -8692,7 +8757,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-11-30T19:19:52.642Z",
+        "updatedAt": "2026-12-01T10:57:06.140Z",
         "teams": [
           {
             "id": 16602,
@@ -8742,7 +8807,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-11-30T19:19:52.642Z",
+        "updatedAt": "2026-12-01T10:57:06.140Z",
         "teams": [
           {
             "id": 313847,
@@ -8792,7 +8857,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-11-30T19:19:52.642Z",
+        "updatedAt": "2026-12-01T10:57:06.140Z",
         "teams": [
           {
             "id": 130177,
