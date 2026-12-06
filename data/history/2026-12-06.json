@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-06T03:17:17.704Z",
+  "lastAttemptAt": "2026-12-06T15:43:23.035Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -26,8 +26,7 @@
               "club": "NEW",
               "slot": 1,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 334,
@@ -141,8 +140,7 @@
               "club": "EVE",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 286,
@@ -223,8 +221,7 @@
               "club": "NEW",
               "slot": 3,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 362,
@@ -298,8 +295,7 @@
               "club": "NEW",
               "slot": 10,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 440,
@@ -459,8 +455,7 @@
               "club": "NEW",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 427,
@@ -560,8 +555,7 @@
               "club": "NEW",
               "slot": 2,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 37,
@@ -734,8 +728,7 @@
               "club": "NEW",
               "slot": 2,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": -2
             },
             {
               "id": 60,
@@ -818,8 +811,8 @@
               "club": "EVE",
               "slot": 10,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 138,
@@ -1018,7 +1011,7 @@
           "playerOutPhotoCode": 463034,
           "playerInDraftRank": 96,
           "playerOutDraftRank": 185,
-          "playerInPoints": 26,
+          "playerInPoints": 28,
           "playerOutPoints": 35,
           "kind": "Waiver"
         },
@@ -1050,7 +1043,7 @@
           "playerOutPhotoCode": 216094,
           "playerInDraftRank": 253,
           "playerOutDraftRank": 175,
-          "playerInPoints": 38,
+          "playerInPoints": 40,
           "playerOutPoints": 6,
           "kind": "Waiver"
         },
@@ -1067,7 +1060,7 @@
           "playerInDraftRank": 413,
           "playerOutDraftRank": 195,
           "playerInPoints": 23,
-          "playerOutPoints": 52,
+          "playerOutPoints": 57,
           "kind": "Free agent"
         },
         {
@@ -1178,7 +1171,7 @@
           "playerOutPhotoCode": 220627,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 461,
-          "playerInPoints": 60,
+          "playerInPoints": 62,
           "playerOutPoints": 62,
           "kind": "Waiver"
         },
@@ -1226,7 +1219,7 @@
           "playerOutPhotoCode": 509416,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 150,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 55,
           "kind": "Waiver"
         },
@@ -1419,7 +1412,7 @@
           "playerInDraftRank": 117,
           "playerOutDraftRank": 280,
           "playerInPoints": 46,
-          "playerOutPoints": 60,
+          "playerOutPoints": 62,
           "kind": "Free agent"
         },
         {
@@ -1499,7 +1492,7 @@
           "playerInDraftRank": 70,
           "playerOutDraftRank": 452,
           "playerInPoints": 3,
-          "playerOutPoints": 36,
+          "playerOutPoints": 51,
           "kind": "Waiver"
         },
         {
@@ -1514,7 +1507,7 @@
           "playerOutPhotoCode": 199796,
           "playerInDraftRank": 195,
           "playerOutDraftRank": 449,
-          "playerInPoints": 52,
+          "playerInPoints": 57,
           "playerOutPoints": 23,
           "kind": "Waiver"
         },
@@ -1547,7 +1540,7 @@
           "playerInDraftRank": 432,
           "playerOutDraftRank": 437,
           "playerInPoints": 46,
-          "playerOutPoints": 44,
+          "playerOutPoints": 46,
           "kind": "Waiver"
         },
         {
@@ -1563,7 +1556,7 @@
           "playerInDraftRank": 150,
           "playerOutDraftRank": 84,
           "playerInPoints": 55,
-          "playerOutPoints": 75,
+          "playerOutPoints": 77,
           "kind": "Waiver"
         },
         {
@@ -1594,7 +1587,7 @@
           "playerOutPhotoCode": 472769,
           "playerInDraftRank": 452,
           "playerOutDraftRank": 35,
-          "playerInPoints": 36,
+          "playerInPoints": 51,
           "playerOutPoints": 30,
           "kind": "Waiver"
         },
@@ -1659,7 +1652,7 @@
           "playerInDraftRank": 111,
           "playerOutDraftRank": 174,
           "playerInPoints": 53,
-          "playerOutPoints": 49,
+          "playerOutPoints": 50,
           "kind": "Waiver"
         },
         {
@@ -1739,7 +1732,7 @@
           "playerInDraftRank": 424,
           "playerOutDraftRank": 248,
           "playerInPoints": 42,
-          "playerOutPoints": 47,
+          "playerOutPoints": 56,
           "kind": "Waiver"
         },
         {
@@ -1786,7 +1779,7 @@
           "playerOutPhotoCode": 510281,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 51,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 11,
           "kind": "Free agent"
         },
@@ -1947,7 +1940,7 @@
           "playerInDraftRank": 184,
           "playerOutDraftRank": 253,
           "playerInPoints": 50,
-          "playerOutPoints": 38,
+          "playerOutPoints": 40,
           "kind": "Free agent"
         },
         {
@@ -2011,7 +2004,7 @@
           "playerInDraftRank": 233,
           "playerOutDraftRank": 195,
           "playerInPoints": 55,
-          "playerOutPoints": 52,
+          "playerOutPoints": 57,
           "kind": "Free agent"
         },
         {
@@ -2043,7 +2036,7 @@
           "playerInDraftRank": 35,
           "playerOutDraftRank": 473,
           "playerInPoints": 30,
-          "playerOutPoints": 45,
+          "playerOutPoints": 46,
           "kind": "Waiver"
         },
         {
@@ -2059,7 +2052,7 @@
           "playerInDraftRank": 617,
           "playerOutDraftRank": 459,
           "playerInPoints": 45,
-          "playerOutPoints": 47,
+          "playerOutPoints": 49,
           "kind": "Waiver"
         },
         {
@@ -2091,7 +2084,7 @@
           "playerInDraftRank": 51,
           "playerOutDraftRank": 84,
           "playerInPoints": 11,
-          "playerOutPoints": 75,
+          "playerOutPoints": 77,
           "kind": "Waiver"
         },
         {
@@ -2186,7 +2179,7 @@
           "playerOutPhotoCode": 247348,
           "playerInDraftRank": 253,
           "playerOutDraftRank": 127,
-          "playerInPoints": 38,
+          "playerInPoints": 40,
           "playerOutPoints": 31,
           "kind": "Waiver"
         },
@@ -2218,7 +2211,7 @@
           "playerOutPhotoCode": 522047,
           "playerInDraftRank": 473,
           "playerOutDraftRank": 391,
-          "playerInPoints": 45,
+          "playerInPoints": 46,
           "playerOutPoints": 71,
           "kind": "Waiver"
         },
@@ -2234,8 +2227,8 @@
           "playerOutPhotoCode": 215413,
           "playerInDraftRank": 174,
           "playerOutDraftRank": 36,
-          "playerInPoints": 49,
-          "playerOutPoints": 59,
+          "playerInPoints": 50,
+          "playerOutPoints": 69,
           "kind": "Waiver"
         },
         {
@@ -2298,7 +2291,7 @@
           "playerOutPhotoCode": 485055,
           "playerInDraftRank": 437,
           "playerOutDraftRank": 495,
-          "playerInPoints": 44,
+          "playerInPoints": 46,
           "playerOutPoints": 56,
           "kind": "Free agent"
         },
@@ -2330,7 +2323,7 @@
           "playerOutPhotoCode": 444463,
           "playerInDraftRank": 195,
           "playerOutDraftRank": 295,
-          "playerInPoints": 52,
+          "playerInPoints": 57,
           "playerOutPoints": 21,
           "kind": "Free agent"
         },
@@ -2346,7 +2339,7 @@
           "playerOutPhotoCode": 544877,
           "playerInDraftRank": 459,
           "playerOutDraftRank": 157,
-          "playerInPoints": 47,
+          "playerInPoints": 49,
           "playerOutPoints": 36,
           "kind": "Free agent"
         },
@@ -2442,7 +2435,7 @@
           "playerOutPhotoCode": 514254,
           "playerInDraftRank": 36,
           "playerOutDraftRank": 268,
-          "playerInPoints": 59,
+          "playerInPoints": 69,
           "playerOutPoints": 62,
           "kind": "Waiver"
         },
@@ -2506,7 +2499,7 @@
           "playerOutPhotoCode": 551210,
           "playerInDraftRank": 572,
           "playerOutDraftRank": 496,
-          "playerInPoints": 32,
+          "playerInPoints": 30,
           "playerOutPoints": 25,
           "kind": "Waiver"
         },
@@ -2555,7 +2548,7 @@
           "playerInDraftRank": 252,
           "playerOutDraftRank": 572,
           "playerInPoints": 44,
-          "playerOutPoints": 32,
+          "playerOutPoints": 30,
           "kind": "Free agent"
         },
         {
@@ -2667,7 +2660,7 @@
           "playerInDraftRank": 295,
           "playerOutDraftRank": 253,
           "playerInPoints": 21,
-          "playerOutPoints": 38,
+          "playerOutPoints": 40,
           "kind": "Waiver"
         },
         {
@@ -2682,7 +2675,7 @@
           "playerOutPhotoCode": 551226,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 74,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 31,
           "kind": "Waiver"
         },
@@ -2698,7 +2691,7 @@
           "playerOutPhotoCode": 470313,
           "playerInDraftRank": 151,
           "playerOutDraftRank": 83,
-          "playerInPoints": 64,
+          "playerInPoints": 72,
           "playerOutPoints": 4,
           "kind": "Waiver"
         },
@@ -2730,7 +2723,7 @@
           "playerOutPhotoCode": 500040,
           "playerInDraftRank": 253,
           "playerOutDraftRank": 191,
-          "playerInPoints": 38,
+          "playerInPoints": 40,
           "playerOutPoints": 12,
           "kind": "Free agent"
         },
@@ -2762,7 +2755,7 @@
           "playerOutPhotoCode": 85633,
           "playerInDraftRank": 402,
           "playerOutDraftRank": 265,
-          "playerInPoints": 44,
+          "playerInPoints": 46,
           "playerOutPoints": 35,
           "kind": "Waiver"
         },
@@ -2843,7 +2836,7 @@
           "playerInDraftRank": 466,
           "playerOutDraftRank": 452,
           "playerInPoints": 66,
-          "playerOutPoints": 36,
+          "playerOutPoints": 51,
           "kind": "Waiver"
         },
         {
@@ -2858,7 +2851,7 @@
           "playerOutPhotoCode": 494521,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 117,
-          "playerInPoints": 60,
+          "playerInPoints": 62,
           "playerOutPoints": 46,
           "kind": "Waiver"
         },
@@ -2970,7 +2963,7 @@
           "playerOutPhotoCode": 544877,
           "playerInDraftRank": 572,
           "playerOutDraftRank": 157,
-          "playerInPoints": 32,
+          "playerInPoints": 30,
           "playerOutPoints": 36,
           "kind": "Waiver"
         },
@@ -3034,7 +3027,7 @@
           "playerOutPhotoCode": 247348,
           "playerInDraftRank": 452,
           "playerOutDraftRank": 127,
-          "playerInPoints": 36,
+          "playerInPoints": 51,
           "playerOutPoints": 31,
           "kind": "Free agent"
         },
@@ -3087,7 +3080,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-06T03:17:17.704Z",
+      "updatedAt": "2026-12-06T15:43:23.035Z",
       "source": "api",
       "stale": false,
       "gameweek": 14,
@@ -3265,7 +3258,6 @@
               "club": "SUN",
               "slot": 15,
               "bench": true,
-              "awaitingKickoff": true,
               "points": 0
             }
           ],
@@ -3335,8 +3327,8 @@
               "club": "EVE",
               "slot": 5,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "assists": 1,
+              "points": 4
             },
             {
               "id": 124,
@@ -3357,8 +3349,7 @@
               "club": "NEW",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 481,
@@ -3411,8 +3402,8 @@
               "club": "SUN",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 9
             },
             {
               "id": 8,
@@ -3491,8 +3482,7 @@
               "club": "NEW",
               "slot": 3,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 5,
@@ -3577,8 +3567,8 @@
               "club": "EVE",
               "slot": 11,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 28,
@@ -3762,8 +3752,7 @@
               "club": "EVE",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 114,
@@ -3794,7 +3783,6 @@
               "club": "EVE",
               "slot": 15,
               "bench": true,
-              "awaitingKickoff": true,
               "points": 0
             }
           ],
@@ -3881,8 +3869,8 @@
               "club": "EVE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 10
             },
             {
               "id": 53,
@@ -3922,8 +3910,7 @@
               "club": "NEW",
               "slot": 11,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 350,
@@ -4019,7 +4006,7 @@
           "playerOutPhotoCode": 83299,
           "playerInDraftRank": 195,
           "playerOutDraftRank": 456,
-          "playerInPoints": 52,
+          "playerInPoints": 57,
           "playerOutPoints": 42,
           "kind": "Waiver"
         },
@@ -4068,7 +4055,7 @@
           "playerInDraftRank": 475,
           "playerOutDraftRank": 473,
           "playerInPoints": 51,
-          "playerOutPoints": 45,
+          "playerOutPoints": 46,
           "kind": "Waiver"
         },
         {
@@ -4131,7 +4118,7 @@
           "playerOutPhotoCode": 249231,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 137,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 62,
           "kind": "Waiver"
         },
@@ -4356,7 +4343,7 @@
           "playerInDraftRank": 268,
           "playerOutDraftRank": 84,
           "playerInPoints": 62,
-          "playerOutPoints": 75,
+          "playerOutPoints": 77,
           "kind": "Waiver"
         },
         {
@@ -4435,7 +4422,7 @@
           "playerOutPhotoCode": 216646,
           "playerInDraftRank": 96,
           "playerOutDraftRank": 108,
-          "playerInPoints": 26,
+          "playerInPoints": 28,
           "playerOutPoints": 24,
           "kind": "Waiver"
         },
@@ -4483,7 +4470,7 @@
           "playerOutPhotoCode": 448047,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 25,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 44,
           "kind": "Waiver"
         },
@@ -4499,7 +4486,7 @@
           "playerOutPhotoCode": 465351,
           "playerInDraftRank": 473,
           "playerOutDraftRank": 66,
-          "playerInPoints": 45,
+          "playerInPoints": 46,
           "playerOutPoints": 34,
           "kind": "Waiver"
         },
@@ -4611,7 +4598,7 @@
           "playerOutPhotoCode": 439509,
           "playerInDraftRank": 36,
           "playerOutDraftRank": 56,
-          "playerInPoints": 59,
+          "playerInPoints": 69,
           "playerOutPoints": 25,
           "kind": "Free agent"
         },
@@ -4708,7 +4695,7 @@
           "playerInDraftRank": 194,
           "playerOutDraftRank": 167,
           "playerInPoints": 51,
-          "playerOutPoints": 31,
+          "playerOutPoints": 36,
           "kind": "Waiver"
         },
         {
@@ -4756,7 +4743,7 @@
           "playerInDraftRank": 252,
           "playerOutDraftRank": 572,
           "playerInPoints": 44,
-          "playerOutPoints": 32,
+          "playerOutPoints": 30,
           "kind": "Waiver"
         },
         {
@@ -4788,7 +4775,7 @@
           "playerInDraftRank": 72,
           "playerOutDraftRank": 103,
           "playerInPoints": 37,
-          "playerOutPoints": 32,
+          "playerOutPoints": 34,
           "kind": "Waiver"
         },
         {
@@ -4868,7 +4855,7 @@
           "playerInDraftRank": 431,
           "playerOutDraftRank": 402,
           "playerInPoints": 80,
-          "playerOutPoints": 44,
+          "playerOutPoints": 46,
           "kind": "Waiver"
         },
         {
@@ -4931,7 +4918,7 @@
           "playerOutPhotoCode": 427623,
           "playerInDraftRank": 572,
           "playerOutDraftRank": 251,
-          "playerInPoints": 32,
+          "playerInPoints": 30,
           "playerOutPoints": 36,
           "kind": "Waiver"
         },
@@ -4995,7 +4982,7 @@
           "playerOutPhotoCode": 50175,
           "playerInDraftRank": 167,
           "playerOutDraftRank": 76,
-          "playerInPoints": 31,
+          "playerInPoints": 36,
           "playerOutPoints": 14,
           "kind": "Waiver"
         },
@@ -5027,7 +5014,7 @@
           "playerOutPhotoCode": 225796,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 138,
-          "playerInPoints": 60,
+          "playerInPoints": 62,
           "playerOutPoints": 3,
           "kind": "Waiver"
         },
@@ -5043,7 +5030,7 @@
           "playerOutPhotoCode": 485055,
           "playerInDraftRank": 402,
           "playerOutDraftRank": 495,
-          "playerInPoints": 44,
+          "playerInPoints": 46,
           "playerOutPoints": 56,
           "kind": "Waiver"
         },
@@ -5075,7 +5062,7 @@
           "playerOutPhotoCode": 439509,
           "playerInDraftRank": 103,
           "playerOutDraftRank": 56,
-          "playerInPoints": 32,
+          "playerInPoints": 34,
           "playerOutPoints": 25,
           "kind": "Waiver"
         },
@@ -5187,7 +5174,7 @@
           "playerOutPhotoCode": 510663,
           "playerInDraftRank": 151,
           "playerOutDraftRank": 20,
-          "playerInPoints": 64,
+          "playerInPoints": 72,
           "playerOutPoints": 0,
           "kind": "Waiver"
         },
@@ -5256,7 +5243,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-06T03:17:17.704Z",
+      "updatedAt": "2026-12-06T15:43:23.035Z",
       "source": "api",
       "stale": false,
       "gameweek": 14,
@@ -5655,8 +5642,7 @@
               "club": "NEW",
               "slot": 3,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 391,
@@ -5708,8 +5694,7 @@
               "club": "NEW",
               "slot": 8,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 249,
@@ -5719,8 +5704,8 @@
               "club": "EVE",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 379,
@@ -6102,8 +6087,7 @@
               "club": "NEW",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 334,
@@ -6267,7 +6251,7 @@
           "playerInDraftRank": 256,
           "playerOutDraftRank": 128,
           "playerInPoints": 30,
-          "playerOutPoints": 43,
+          "playerOutPoints": 46,
           "kind": "Free agent"
         },
         {
@@ -6523,7 +6507,7 @@
           "playerInDraftRank": 393,
           "playerOutDraftRank": 459,
           "playerInPoints": 59,
-          "playerOutPoints": 47,
+          "playerOutPoints": 49,
           "kind": "Waiver"
         },
         {
@@ -6603,7 +6587,7 @@
           "playerInDraftRank": 107,
           "playerOutDraftRank": 167,
           "playerInPoints": 31,
-          "playerOutPoints": 31,
+          "playerOutPoints": 36,
           "kind": "Waiver"
         },
         {
@@ -6667,7 +6651,7 @@
           "playerInDraftRank": 431,
           "playerOutDraftRank": 248,
           "playerInPoints": 80,
-          "playerOutPoints": 47,
+          "playerOutPoints": 56,
           "kind": "Waiver"
         },
         {
@@ -6731,7 +6715,7 @@
           "playerInDraftRank": 165,
           "playerOutDraftRank": 103,
           "playerInPoints": 82,
-          "playerOutPoints": 32,
+          "playerOutPoints": 34,
           "kind": "Waiver"
         },
         {
@@ -6746,7 +6730,7 @@
           "playerOutPhotoCode": 224117,
           "playerInDraftRank": 167,
           "playerOutDraftRank": 18,
-          "playerInPoints": 31,
+          "playerInPoints": 36,
           "playerOutPoints": 14,
           "kind": "Waiver"
         },
@@ -6810,7 +6794,7 @@
           "playerOutPhotoCode": 513545,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 228,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 40,
           "kind": "Free agent"
         },
@@ -6890,8 +6874,8 @@
           "playerOutPhotoCode": 463726,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 572,
-          "playerInPoints": 60,
-          "playerOutPoints": 32,
+          "playerInPoints": 62,
+          "playerOutPoints": 30,
           "kind": "Waiver"
         },
         {
@@ -6954,7 +6938,7 @@
           "playerOutPhotoCode": 544877,
           "playerInDraftRank": 572,
           "playerOutDraftRank": 157,
-          "playerInPoints": 32,
+          "playerInPoints": 30,
           "playerOutPoints": 36,
           "kind": "Waiver"
         },
@@ -7002,7 +6986,7 @@
           "playerOutPhotoCode": 221466,
           "playerInDraftRank": 459,
           "playerOutDraftRank": 60,
-          "playerInPoints": 47,
+          "playerInPoints": 49,
           "playerOutPoints": 14,
           "kind": "Waiver"
         },
@@ -7114,7 +7098,7 @@
           "playerOutPhotoCode": 178301,
           "playerInDraftRank": 151,
           "playerOutDraftRank": 11,
-          "playerInPoints": 64,
+          "playerInPoints": 72,
           "playerOutPoints": 0,
           "kind": "Waiver"
         },
@@ -7146,7 +7130,7 @@
           "playerOutPhotoCode": 153682,
           "playerInDraftRank": 103,
           "playerOutDraftRank": 34,
-          "playerInPoints": 32,
+          "playerInPoints": 34,
           "playerOutPoints": 18,
           "kind": "Waiver"
         },
@@ -7199,7 +7183,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-06T03:17:17.704Z",
+      "updatedAt": "2026-12-06T15:43:23.035Z",
       "source": "api",
       "stale": false,
       "gameweek": 14,
@@ -7368,7 +7352,6 @@
               "club": "EVE",
               "slot": 14,
               "bench": true,
-              "awaitingKickoff": true,
               "points": 0
             },
             {
@@ -7379,7 +7362,6 @@
               "club": "FUL",
               "slot": 15,
               "bench": true,
-              "awaitingKickoff": true,
               "points": 0
             }
           ],
@@ -7406,8 +7388,7 @@
               "club": "NEW",
               "slot": 1,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 390,
@@ -7427,8 +7408,7 @@
               "club": "NEW",
               "slot": 3,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 330,
@@ -7521,8 +7501,7 @@
               "club": "EVE",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 214,
@@ -7621,8 +7600,7 @@
               "club": "NEW",
               "slot": 5,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 426,
@@ -7677,8 +7655,8 @@
               "club": "FUL",
               "slot": 10,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "assists": 1,
+              "points": 4
             },
             {
               "id": 249,
@@ -7688,8 +7666,8 @@
               "club": "EVE",
               "slot": 11,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 82,
@@ -7841,8 +7819,8 @@
               "club": "EVE",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 1,
+              "points": 10
             },
             {
               "id": 138,
@@ -7924,7 +7902,7 @@
           "playerOutPhotoCode": 437730,
           "playerInDraftRank": 84,
           "playerOutDraftRank": 6,
-          "playerInPoints": 75,
+          "playerInPoints": 77,
           "playerOutPoints": 41,
           "kind": "Waiver"
         },
@@ -8020,7 +7998,7 @@
           "playerOutPhotoCode": 438234,
           "playerInDraftRank": 193,
           "playerOutDraftRank": 30,
-          "playerInPoints": 36,
+          "playerInPoints": 40,
           "playerOutPoints": 32,
           "kind": "Waiver"
         },
@@ -8164,7 +8142,7 @@
           "playerOutPhotoCode": 437730,
           "playerInDraftRank": 36,
           "playerOutDraftRank": 6,
-          "playerInPoints": 59,
+          "playerInPoints": 69,
           "playerOutPoints": 41,
           "kind": "Waiver"
         },
@@ -8277,7 +8255,7 @@
           "playerInDraftRank": 14,
           "playerOutDraftRank": 103,
           "playerInPoints": 54,
-          "playerOutPoints": 32,
+          "playerOutPoints": 34,
           "kind": "Waiver"
         },
         {
@@ -8404,7 +8382,7 @@
           "playerOutPhotoCode": 448104,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 153,
-          "playerInPoints": 60,
+          "playerInPoints": 62,
           "playerOutPoints": 8,
           "kind": "Waiver"
         },
@@ -8485,7 +8463,7 @@
           "playerInDraftRank": 463,
           "playerOutDraftRank": 280,
           "playerInPoints": 89,
-          "playerOutPoints": 60,
+          "playerOutPoints": 62,
           "kind": "Waiver"
         },
         {
@@ -8612,7 +8590,7 @@
           "playerOutPhotoCode": 445087,
           "playerInDraftRank": 280,
           "playerOutDraftRank": 233,
-          "playerInPoints": 60,
+          "playerInPoints": 62,
           "playerOutPoints": 55,
           "kind": "Waiver"
         },
@@ -8628,7 +8606,7 @@
           "playerOutPhotoCode": 247632,
           "playerInDraftRank": 103,
           "playerOutDraftRank": 39,
-          "playerInPoints": 32,
+          "playerInPoints": 34,
           "playerOutPoints": 62,
           "kind": "Waiver"
         },
@@ -8644,7 +8622,7 @@
           "playerOutPhotoCode": 510663,
           "playerInDraftRank": 151,
           "playerOutDraftRank": 20,
-          "playerInPoints": 64,
+          "playerInPoints": 72,
           "playerOutPoints": 0,
           "kind": "Free agent"
         },
@@ -8793,7 +8771,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-06T03:17:17.704Z",
+      "updatedAt": "2026-12-06T15:43:23.035Z",
       "source": "api",
       "stale": false,
       "gameweek": 14,
@@ -9576,7 +9554,7 @@
     },
     "14": {
       "A": {
-        "updatedAt": "2026-12-06T03:17:17.704Z",
+        "updatedAt": "2026-12-06T15:43:23.035Z",
         "teams": [
           {
             "id": 157661,
@@ -9585,7 +9563,7 @@
             "division": "A",
             "gameweekPoints": 28,
             "totalPoints": 653,
-            "benchPoints": 7
+            "benchPoints": 9
           },
           {
             "id": 17374,
@@ -9626,7 +9604,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-06T03:17:17.704Z",
+        "updatedAt": "2026-12-06T15:43:23.035Z",
         "teams": [
           {
             "id": 16076,
@@ -9644,7 +9622,7 @@
             "division": "B",
             "gameweekPoints": 22,
             "totalPoints": 667,
-            "benchPoints": 3
+            "benchPoints": 12
           },
           {
             "id": 285309,
@@ -9662,7 +9640,7 @@
             "division": "B",
             "gameweekPoints": 40,
             "totalPoints": 573,
-            "benchPoints": 9
+            "benchPoints": 11
           },
           {
             "id": 264049,
@@ -9676,7 +9654,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-06T03:17:17.704Z",
+        "updatedAt": "2026-12-06T15:43:23.035Z",
         "teams": [
           {
             "id": 313847,
@@ -9721,12 +9699,12 @@
             "division": "C",
             "gameweekPoints": 21,
             "totalPoints": 553,
-            "benchPoints": 4
+            "benchPoints": 6
           }
         ]
       },
       "D": {
-        "updatedAt": "2026-12-06T03:17:17.704Z",
+        "updatedAt": "2026-12-06T15:43:23.035Z",
         "teams": [
           {
             "id": 130177,
@@ -9744,7 +9722,7 @@
             "division": "D",
             "gameweekPoints": 28,
             "totalPoints": 595,
-            "benchPoints": 8
+            "benchPoints": 10
           },
           {
             "id": 50027,
