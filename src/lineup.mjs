@@ -135,7 +135,7 @@ function playerToken(player, key, topScore) {
     const description = `${t(label)}: ${number(count)}`;
     return `<span class="pitch-event ${field}" role="img" aria-label="${description}" title="${description}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${icon}</svg>${number(count)}</span>`;
   }).join('');
-  return `<li class="pitch-player"><a href="${playerRoute(player.id, player.photoCode, key)}"><span class="pitch-portrait">${renderPlayerAvatar(player.photoCode, player.position === 'GK')}${badge}${events}</span><strong class="pitch-player-name" title="${e(player.name)}">${e(player.name)}</strong><span class="pitch-player-club">${e(player.club)}<span class="sr-only"> · ${e(t(player.position))}</span></span></a></li>`;
+  return `<li class="pitch-player"><a href="${playerRoute(player.id, player.photoCode, key)}"><span class="pitch-portrait">${renderPlayerAvatar(player.photoCode, player.position === 'GK')}${badge}</span><strong class="pitch-player-name" title="${e(player.name)}">${e(player.name)}</strong><span class="pitch-player-club">${e(player.club)}<span class="sr-only"> · ${e(t(player.position))}</span></span>${events ? `<span class="pitch-events">${events}</span>` : ''}</a></li>`;
 }
 
 export function renderLineup(team, key = 'D', roles) {

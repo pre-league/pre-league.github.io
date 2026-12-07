@@ -19,18 +19,31 @@ const searchToggle = document.querySelector('#search-toggle');
 const searchCancel = document.querySelector('#search-cancel');
 const topbar = document.querySelector('#topbar');
 const design = document.querySelector('#design');
-function applyDesign() {
-  document.documentElement.dataset.design = design.value;
-  document.querySelector('meta[name="theme-color"]').content = design.selectedOptions[0].dataset.themeColor;
+const designChoices = [...design.querySelectorAll('button')];
+function applyDesign(choice) {
+  document.documentElement.dataset.design = choice.value;
+  document.querySelector('meta[name="theme-color"]').content = choice.dataset.themeColor;
+  for (const button of designChoices) button.setAttribute('aria-pressed', String(button === choice));
 }
+let savedDesign;
 try {
-  const saved = localStorage.getItem('pre-ftw-design');
-  if ([...design.options].some(option => option.value === saved)) design.value = saved;
+  savedDesign = localStorage.getItem('pre-ftw-design');
 } catch { /* Storage can be unavailable in private browsing. */ }
-applyDesign();
-design.addEventListener('change', () => {
-  applyDesign();
-  try { localStorage.setItem('pre-ftw-design', design.value); } catch { /* Keep the selection for this visit. */ }
+applyDesign(designChoices.find(button => button.value === savedDesign) ?? designChoices[0]);
+function closeDesign() {
+  design.open = false;
+  design.querySelector('summary').focus();
+}
+for (const button of designChoices) button.addEventListener('click', () => {
+  applyDesign(button);
+  try { localStorage.setItem('pre-ftw-design', button.value); } catch { /* Keep the selection for this visit. */ }
+  closeDesign();
+});
+design.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && design.open) closeDesign();
+});
+window.addEventListener('click', event => {
+  if (design.open && !design.contains(event.target)) design.open = false;
 });
 const languageButton = document.querySelector('#language-toggle');
 const languageFlag = document.querySelector('#language-flag');

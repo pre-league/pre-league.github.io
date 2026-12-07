@@ -29,17 +29,14 @@ for (const division of ['A', 'D']) {
     }]));
     elements['#search'].dataset = { i18n: 'placeholder aria-label' };
     elements['#search'].attributes = { placeholder: 'Find a club', 'aria-label': 'Search teams and managers' };
-    const design = {
-      value: 'fotmob',
-      options: [
-        { value: 'fotmob', dataset: { themeColor: '#101010' } },
-        { value: 'fantasy', dataset: { themeColor: '#37003c' } },
-        { value: 'flashscore', dataset: { themeColor: '#001e28' } }
-      ],
-      get selectedOptions() { return this.options.filter(option => option.value === this.value); },
-      addEventListener(name, handler) { this[name] = handler; }
+    const choices = [['fotmob', '#101010'], ['fantasy', '#37003c'], ['flashscore', '#001e28']].map(([value, themeColor]) => ({
+      ...elements['#search'], value, dataset: { themeColor }, listeners: {}, attributes: {}
+    }));
+    const design = elements['#design'] = {
+      ...elements['#search'], listeners: {}, querySelectorAll: () => choices,
+      querySelector: () => elements['#design-summary']
     };
-    elements['#design'] = design;
+    elements['#design-summary'] = { ...elements['#search'] };
     elements['meta[name="theme-color"]'] = {};
     const preferences = new Map([['pre-ftw-design', division === 'A' ? 'fantasy' : 'retired-design']]);
     const listeners = {};
@@ -66,11 +63,15 @@ for (const division of ['A', 'D']) {
     });
     await import(`../src/app.mjs?regression=${division}`);
     assert.equal(document.documentElement.dataset.design, division === 'A' ? 'fantasy' : 'fotmob');
-    design.value = division === 'A' ? 'flashscore' : 'fantasy';
-    design.change();
-    assert.equal(document.documentElement.dataset.design, design.value);
-    assert.equal(elements['meta[name="theme-color"]'].content, design.selectedOptions[0].dataset.themeColor);
-    assert.equal(preferences.get('pre-ftw-design'), design.value);
+    const choice = choices[division === 'A' ? 2 : 1];
+    design.open = true;
+    choice.listeners.click();
+    assert.equal(document.documentElement.dataset.design, choice.value);
+    assert.equal(elements['meta[name="theme-color"]'].content, choice.dataset.themeColor);
+    assert.equal(preferences.get('pre-ftw-design'), choice.value);
+    assert.deepEqual(choices.filter(button => button.attributes['aria-pressed'] === 'true'), [choice]);
+    assert.equal(design.open, false);
+    assert.equal(elements['#design-summary'].focused, true);
     await new Promise(resolve => setImmediate(resolve));
     assert.equal(elements['#app'].attributes['aria-busy'], 'false');
     assert.equal(elements['#main'].attributes['data-page'], 'league');
