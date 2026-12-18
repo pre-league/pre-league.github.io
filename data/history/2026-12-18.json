@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-18T12:52:16.375Z",
+  "lastAttemptAt": "2026-12-18T18:57:44.953Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -878,6 +878,22 @@
         }
       ],
       "transactions": [
+        {
+          "id": 27596430,
+          "teamId": 15016,
+          "gameweek": 16,
+          "playerInId": 328,
+          "playerOutId": 533,
+          "playerIn": "Struijk",
+          "playerOut": "Mukiele",
+          "playerInPhotoCode": 222694,
+          "playerOutPhotoCode": 200834,
+          "playerInDraftRank": 264,
+          "playerOutDraftRank": 119,
+          "playerInPoints": 20,
+          "playerOutPoints": 53,
+          "kind": "Free agent"
+        },
         {
           "id": 27595393,
           "teamId": 17374,
@@ -3487,7 +3503,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-18T12:52:16.375Z",
+      "updatedAt": "2026-12-18T18:57:44.953Z",
       "source": "api",
       "stale": false,
       "gameweek": 15,
@@ -4366,6 +4382,22 @@
         }
       ],
       "transactions": [
+        {
+          "id": 27601510,
+          "teamId": 16602,
+          "gameweek": 16,
+          "playerInId": 534,
+          "playerOutId": 472,
+          "playerIn": "Hume",
+          "playerOut": "Murillo",
+          "playerInPhotoCode": 487676,
+          "playerOutPhotoCode": 575476,
+          "playerInDraftRank": 454,
+          "playerOutDraftRank": 158,
+          "playerInPoints": 54,
+          "playerOutPoints": 53,
+          "kind": "Free agent"
+        },
         {
           "id": 26959035,
           "teamId": 39254,
@@ -5759,7 +5791,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-18T12:52:16.375Z",
+      "updatedAt": "2026-12-18T18:57:44.953Z",
       "source": "api",
       "stale": false,
       "gameweek": 15,
@@ -7892,7 +7924,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-18T12:52:16.375Z",
+      "updatedAt": "2026-12-18T18:57:44.953Z",
       "source": "api",
       "stale": false,
       "gameweek": 15,
@@ -9608,7 +9640,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-18T12:52:16.375Z",
+      "updatedAt": "2026-12-18T18:57:44.953Z",
       "source": "api",
       "stale": false,
       "gameweek": 15,
@@ -10584,7 +10616,7 @@
     },
     "15": {
       "A": {
-        "updatedAt": "2026-12-18T12:52:16.375Z",
+        "updatedAt": "2026-12-18T18:57:44.953Z",
         "teams": [
           {
             "id": 17374,
@@ -10634,7 +10666,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-18T12:52:16.375Z",
+        "updatedAt": "2026-12-18T18:57:44.953Z",
         "teams": [
           {
             "id": 16602,
@@ -10684,7 +10716,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-18T12:52:16.375Z",
+        "updatedAt": "2026-12-18T18:57:44.953Z",
         "teams": [
           {
             "id": 313847,
@@ -10734,7 +10766,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-18T12:52:16.375Z",
+        "updatedAt": "2026-12-18T18:57:44.953Z",
         "teams": [
           {
             "id": 130177,
