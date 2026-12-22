@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-21T15:30:17.692Z",
+  "lastAttemptAt": "2026-12-22T03:21:30.308Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -152,8 +152,7 @@
               "club": "CHE",
               "slot": 13,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 426,
@@ -188,8 +187,8 @@
           "initials": "GM",
           "rank": 2,
           "lastRank": 2,
-          "total": 747,
-          "eventPoints": 45,
+          "total": 746,
+          "eventPoints": 44,
           "waiverPick": 4,
           "squad": [
             {
@@ -510,8 +509,7 @@
               "club": "CHE",
               "slot": 14,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 428,
@@ -535,8 +533,8 @@
           "initials": "MS",
           "rank": 4,
           "lastRank": 5,
-          "total": 716,
-          "eventPoints": 51,
+          "total": 720,
+          "eventPoints": 55,
           "waiverPick": 2,
           "squad": [
             {
@@ -611,8 +609,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 40,
@@ -622,8 +619,7 @@
               "club": "CHE",
               "slot": 8,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 377,
@@ -696,7 +692,6 @@
               "club": "CHE",
               "slot": 15,
               "bench": true,
-              "awaitingKickoff": true,
               "points": 0
             }
           ],
@@ -711,8 +706,8 @@
           "initials": "DC",
           "rank": 5,
           "lastRank": 4,
-          "total": 709,
-          "eventPoints": 39,
+          "total": 712,
+          "eventPoints": 42,
           "waiverPick": 1,
           "squad": [
             {
@@ -788,8 +783,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 397,
@@ -821,8 +815,8 @@
               "club": "AVL",
               "slot": 10,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 2
             },
             {
               "id": 138,
@@ -896,7 +890,7 @@
           "playerInDraftRank": 48,
           "playerOutDraftRank": 111,
           "playerInPoints": 43,
-          "playerOutPoints": 64,
+          "playerOutPoints": 75,
           "kind": "Free agent"
         },
         {
@@ -943,7 +937,7 @@
           "playerOutPhotoCode": 169432,
           "playerInDraftRank": 76,
           "playerOutDraftRank": 223,
-          "playerInPoints": 15,
+          "playerInPoints": 17,
           "playerOutPoints": 73,
           "kind": "Free agent"
         },
@@ -991,7 +985,7 @@
           "playerOutPhotoCode": 480457,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 366,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 73,
           "kind": "Waiver"
         },
@@ -1040,7 +1034,7 @@
           "playerInDraftRank": 268,
           "playerOutDraftRank": 352,
           "playerInPoints": 89,
-          "playerOutPoints": 58,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -1200,7 +1194,7 @@
           "playerInDraftRank": 54,
           "playerOutDraftRank": 147,
           "playerInPoints": 44,
-          "playerOutPoints": 56,
+          "playerOutPoints": 58,
           "kind": "Free agent"
         },
         {
@@ -1216,7 +1210,7 @@
           "playerInDraftRank": 498,
           "playerOutDraftRank": 427,
           "playerInPoints": 61,
-          "playerOutPoints": 48,
+          "playerOutPoints": 55,
           "kind": "Free agent"
         },
         {
@@ -1295,7 +1289,7 @@
           "playerOutPhotoCode": 435997,
           "playerInDraftRank": 352,
           "playerOutDraftRank": 82,
-          "playerInPoints": 58,
+          "playerInPoints": 73,
           "playerOutPoints": 49,
           "kind": "Waiver"
         },
@@ -1344,7 +1338,7 @@
           "playerInDraftRank": 117,
           "playerOutDraftRank": 413,
           "playerInPoints": 48,
-          "playerOutPoints": 23,
+          "playerOutPoints": 24,
           "kind": "Free agent"
         },
         {
@@ -1359,8 +1353,8 @@
           "playerOutPhotoCode": 653481,
           "playerInDraftRank": 147,
           "playerOutDraftRank": 352,
-          "playerInPoints": 56,
-          "playerOutPoints": 58,
+          "playerInPoints": 58,
+          "playerOutPoints": 73,
           "kind": "Free agent"
         },
         {
@@ -1376,7 +1370,7 @@
           "playerInDraftRank": 486,
           "playerOutDraftRank": 452,
           "playerInPoints": 62,
-          "playerOutPoints": 24,
+          "playerOutPoints": 30,
           "kind": "Free agent"
         },
         {
@@ -1391,7 +1385,7 @@
           "playerOutPhotoCode": 191866,
           "playerInDraftRank": 452,
           "playerOutDraftRank": 469,
-          "playerInPoints": 24,
+          "playerInPoints": 30,
           "playerOutPoints": 68,
           "kind": "Free agent"
         },
@@ -1408,7 +1402,7 @@
           "playerInDraftRank": 27,
           "playerOutDraftRank": 39,
           "playerInPoints": 58,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Free agent"
         },
         {
@@ -1519,7 +1513,7 @@
           "playerOutPhotoCode": 480455,
           "playerInDraftRank": 413,
           "playerOutDraftRank": 195,
-          "playerInPoints": 23,
+          "playerInPoints": 24,
           "playerOutPoints": 64,
           "kind": "Free agent"
         },
@@ -1599,7 +1593,7 @@
           "playerOutPhotoCode": 249231,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 137,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 73,
           "kind": "Free agent"
         },
@@ -1647,8 +1641,8 @@
           "playerOutPhotoCode": 122806,
           "playerInDraftRank": 352,
           "playerOutDraftRank": 147,
-          "playerInPoints": 58,
-          "playerOutPoints": 56,
+          "playerInPoints": 73,
+          "playerOutPoints": 58,
           "kind": "Waiver"
         },
         {
@@ -1791,7 +1785,7 @@
           "playerOutPhotoCode": 448047,
           "playerInDraftRank": 147,
           "playerOutDraftRank": 25,
-          "playerInPoints": 56,
+          "playerInPoints": 58,
           "playerOutPoints": 54,
           "kind": "Waiver"
         },
@@ -1968,7 +1962,7 @@
           "playerInDraftRank": 195,
           "playerOutDraftRank": 452,
           "playerInPoints": 64,
-          "playerOutPoints": 24,
+          "playerOutPoints": 30,
           "kind": "Waiver"
         },
         {
@@ -2111,7 +2105,7 @@
           "playerOutPhotoCode": 577725,
           "playerInDraftRank": 111,
           "playerOutDraftRank": 174,
-          "playerInPoints": 64,
+          "playerInPoints": 75,
           "playerOutPoints": 50,
           "kind": "Waiver"
         },
@@ -2160,7 +2154,7 @@
           "playerInDraftRank": 27,
           "playerOutDraftRank": 39,
           "playerInPoints": 58,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -2175,7 +2169,7 @@
           "playerOutPhotoCode": 445087,
           "playerInDraftRank": 452,
           "playerOutDraftRank": 233,
-          "playerInPoints": 24,
+          "playerInPoints": 30,
           "playerOutPoints": 64,
           "kind": "Waiver"
         },
@@ -2191,7 +2185,7 @@
           "playerOutPhotoCode": 498016,
           "playerInDraftRank": 427,
           "playerOutDraftRank": 248,
-          "playerInPoints": 48,
+          "playerInPoints": 55,
           "playerOutPoints": 58,
           "kind": "Waiver"
         },
@@ -2303,7 +2297,7 @@
           "playerOutPhotoCode": 176297,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 31,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 19,
           "kind": "Waiver"
         },
@@ -2320,7 +2314,7 @@
           "playerInDraftRank": 19,
           "playerOutDraftRank": 111,
           "playerInPoints": 88,
-          "playerOutPoints": 64,
+          "playerOutPoints": 75,
           "kind": "Waiver"
         },
         {
@@ -2352,7 +2346,7 @@
           "playerInDraftRank": 338,
           "playerOutDraftRank": 256,
           "playerInPoints": 83,
-          "playerOutPoints": 32,
+          "playerOutPoints": 33,
           "kind": "Waiver"
         },
         {
@@ -2415,7 +2409,7 @@
           "playerOutPhotoCode": 440993,
           "playerInDraftRank": 111,
           "playerOutDraftRank": 75,
-          "playerInPoints": 64,
+          "playerInPoints": 75,
           "playerOutPoints": 56,
           "kind": "Free agent"
         },
@@ -2432,7 +2426,7 @@
           "playerInDraftRank": 88,
           "playerOutDraftRank": 76,
           "playerInPoints": 33,
-          "playerOutPoints": 15,
+          "playerOutPoints": 17,
           "kind": "Free agent"
         },
         {
@@ -2559,7 +2553,7 @@
           "playerOutPhotoCode": 485711,
           "playerInDraftRank": 53,
           "playerOutDraftRank": 29,
-          "playerInPoints": 81,
+          "playerInPoints": 83,
           "playerOutPoints": 8,
           "kind": "Waiver"
         },
@@ -2831,7 +2825,7 @@
           "playerOutPhotoCode": 444102,
           "playerInDraftRank": 76,
           "playerOutDraftRank": 80,
-          "playerInPoints": 15,
+          "playerInPoints": 17,
           "playerOutPoints": 82,
           "kind": "Free agent"
         },
@@ -2992,7 +2986,7 @@
           "playerInDraftRank": 185,
           "playerOutDraftRank": 53,
           "playerInPoints": 55,
-          "playerOutPoints": 81,
+          "playerOutPoints": 83,
           "kind": "Waiver"
         },
         {
@@ -3472,7 +3466,7 @@
           "playerInDraftRank": 196,
           "playerOutDraftRank": 49,
           "playerInPoints": 18,
-          "playerOutPoints": 30,
+          "playerOutPoints": 32,
           "kind": "Free agent"
         },
         {
@@ -3540,7 +3534,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-21T15:30:17.692Z",
+      "updatedAt": "2026-12-22T03:21:30.308Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -3558,8 +3552,8 @@
           "initials": "MP",
           "rank": 1,
           "lastRank": 1,
-          "total": 802,
-          "eventPoints": 69,
+          "total": 804,
+          "eventPoints": 71,
           "waiverPick": 5,
           "squad": [
             {
@@ -3646,8 +3640,7 @@
               "club": "CHE",
               "slot": 8,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 13,
@@ -3812,8 +3805,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 480,
@@ -3913,8 +3905,8 @@
           "initials": "TF",
           "rank": 3,
           "lastRank": 3,
-          "total": 746,
-          "eventPoints": 30,
+          "total": 748,
+          "eventPoints": 32,
           "waiverPick": 3,
           "squad": [
             {
@@ -4017,8 +4009,8 @@
               "club": "AVL",
               "slot": 10,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 2
             },
             {
               "id": 249,
@@ -4038,8 +4030,7 @@
               "club": "CHE",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 452,
@@ -4084,8 +4075,8 @@
           "initials": "JC",
           "rank": 4,
           "lastRank": 4,
-          "total": 671,
-          "eventPoints": 40,
+          "total": 682,
+          "eventPoints": 51,
           "waiverPick": 2,
           "squad": [
             {
@@ -4179,8 +4170,9 @@
               "club": "AVL",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "assists": 2,
+              "cleanSheets": 1,
+              "points": 11
             },
             {
               "id": 628,
@@ -4221,8 +4213,7 @@
               "club": "CHE",
               "slot": 13,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 465,
@@ -4397,8 +4388,7 @@
               "club": "CHE",
               "slot": 13,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 87,
@@ -4486,7 +4476,7 @@
           "playerOutPhotoCode": 437730,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 6,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 43,
           "kind": "Waiver"
         },
@@ -4583,7 +4573,7 @@
           "playerInDraftRank": 82,
           "playerOutDraftRank": 39,
           "playerInPoints": 49,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Free agent"
         },
         {
@@ -4678,8 +4668,8 @@
           "playerOutPhotoCode": 653481,
           "playerInDraftRank": 111,
           "playerOutDraftRank": 352,
-          "playerInPoints": 64,
-          "playerOutPoints": 58,
+          "playerInPoints": 75,
+          "playerOutPoints": 73,
           "kind": "Free agent"
         },
         {
@@ -4694,7 +4684,7 @@
           "playerOutPhotoCode": 222683,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 105,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 52,
           "kind": "Free agent"
         },
@@ -4886,8 +4876,8 @@
           "playerOutPhotoCode": 247632,
           "playerInDraftRank": 352,
           "playerOutDraftRank": 39,
-          "playerInPoints": 58,
-          "playerOutPoints": 71,
+          "playerInPoints": 73,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -5110,7 +5100,7 @@
           "playerOutPhotoCode": 510281,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 51,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 11,
           "kind": "Free agent"
         },
@@ -5575,7 +5565,7 @@
           "playerInDraftRank": 167,
           "playerOutDraftRank": 76,
           "playerInPoints": 42,
-          "playerOutPoints": 15,
+          "playerOutPoints": 17,
           "kind": "Waiver"
         },
         {
@@ -5670,7 +5660,7 @@
           "playerOutPhotoCode": 178301,
           "playerInDraftRank": 53,
           "playerOutDraftRank": 11,
-          "playerInPoints": 81,
+          "playerInPoints": 83,
           "playerOutPoints": 0,
           "kind": "Free agent"
         },
@@ -5751,7 +5741,7 @@
           "playerInDraftRank": 71,
           "playerOutDraftRank": 39,
           "playerInPoints": 84,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -5799,7 +5789,7 @@
           "playerInDraftRank": 674,
           "playerOutDraftRank": 269,
           "playerInPoints": 64,
-          "playerOutPoints": 12,
+          "playerOutPoints": 13,
           "kind": "Waiver"
         },
         {
@@ -5835,7 +5825,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-21T15:30:17.692Z",
+      "updatedAt": "2026-12-22T03:21:30.308Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -5853,8 +5843,8 @@
           "initials": "HP",
           "rank": 1,
           "lastRank": 1,
-          "total": 776,
-          "eventPoints": 62,
+          "total": 778,
+          "eventPoints": 64,
           "waiverPick": 5,
           "squad": [
             {
@@ -5929,8 +5919,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 68,
@@ -6161,8 +6150,8 @@
               "club": "AVL",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 7
             },
             {
               "id": 249,
@@ -6206,8 +6195,8 @@
           "initials": "JF",
           "rank": 3,
           "lastRank": 2,
-          "total": 737,
-          "eventPoints": 39,
+          "total": 739,
+          "eventPoints": 41,
           "waiverPick": 3,
           "squad": [
             {
@@ -6324,8 +6313,8 @@
               "club": "AVL",
               "slot": 11,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 2
             },
             {
               "id": 496,
@@ -6379,8 +6368,8 @@
           "initials": "fb",
           "rank": 4,
           "lastRank": 4,
-          "total": 688,
-          "eventPoints": 41,
+          "total": 689,
+          "eventPoints": 42,
           "waiverPick": 2,
           "squad": [
             {
@@ -6464,8 +6453,7 @@
               "club": "CHE",
               "slot": 8,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 155,
@@ -6510,8 +6498,7 @@
               "club": "CHE",
               "slot": 12,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 346,
@@ -6557,8 +6544,8 @@
           "initials": "MV",
           "rank": 5,
           "lastRank": 5,
-          "total": 648,
-          "eventPoints": 35,
+          "total": 661,
+          "eventPoints": 48,
           "waiverPick": 1,
           "squad": [
             {
@@ -6633,8 +6620,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 78,
@@ -6654,8 +6640,9 @@
               "club": "AVL",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "assists": 2,
+              "cleanSheets": 1,
+              "points": 11
             },
             {
               "id": 554,
@@ -6676,8 +6663,7 @@
               "club": "CHE",
               "slot": 11,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 566,
@@ -6883,7 +6869,7 @@
           "playerInDraftRank": 38,
           "playerOutDraftRank": 147,
           "playerInPoints": 68,
-          "playerOutPoints": 56,
+          "playerOutPoints": 58,
           "kind": "Waiver"
         },
         {
@@ -6946,7 +6932,7 @@
           "playerOutPhotoCode": 466052,
           "playerInDraftRank": 147,
           "playerOutDraftRank": 17,
-          "playerInPoints": 56,
+          "playerInPoints": 58,
           "playerOutPoints": 60,
           "kind": "Waiver"
         },
@@ -7042,7 +7028,7 @@
           "playerOutPhotoCode": 111234,
           "playerInDraftRank": 256,
           "playerOutDraftRank": 128,
-          "playerInPoints": 32,
+          "playerInPoints": 33,
           "playerOutPoints": 48,
           "kind": "Free agent"
         },
@@ -7058,7 +7044,7 @@
           "playerOutPhotoCode": 209244,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 28,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 26,
           "kind": "Free agent"
         },
@@ -7155,7 +7141,7 @@
           "playerInDraftRank": 19,
           "playerOutDraftRank": 39,
           "playerInPoints": 88,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -7250,8 +7236,8 @@
           "playerOutPhotoCode": 98980,
           "playerInDraftRank": 427,
           "playerOutDraftRank": 256,
-          "playerInPoints": 48,
-          "playerOutPoints": 32,
+          "playerInPoints": 55,
+          "playerOutPoints": 33,
           "kind": "Waiver"
         },
         {
@@ -7362,7 +7348,7 @@
           "playerOutPhotoCode": 166989,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 98,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 47,
           "kind": "Free agent"
         },
@@ -7618,7 +7604,7 @@
           "playerOutPhotoCode": 499604,
           "playerInDraftRank": 111,
           "playerOutDraftRank": 48,
-          "playerInPoints": 64,
+          "playerInPoints": 75,
           "playerOutPoints": 43,
           "kind": "Waiver"
         },
@@ -7746,7 +7732,7 @@
           "playerOutPhotoCode": 485711,
           "playerInDraftRank": 53,
           "playerOutDraftRank": 29,
-          "playerInPoints": 81,
+          "playerInPoints": 83,
           "playerOutPoints": 8,
           "kind": "Waiver"
         },
@@ -7859,7 +7845,7 @@
           "playerInDraftRank": 69,
           "playerOutDraftRank": 76,
           "playerInPoints": 83,
-          "playerOutPoints": 15,
+          "playerOutPoints": 17,
           "kind": "Waiver"
         },
         {
@@ -7975,7 +7961,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-21T15:30:17.692Z",
+      "updatedAt": "2026-12-22T03:21:30.308Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -7993,8 +7979,8 @@
           "initials": "AN",
           "rank": 1,
           "lastRank": 1,
-          "total": 815,
-          "eventPoints": 55,
+          "total": 816,
+          "eventPoints": 56,
           "waiverPick": 4,
           "squad": [
             {
@@ -8082,8 +8068,7 @@
               "club": "CHE",
               "slot": 8,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 2
             },
             {
               "id": 223,
@@ -8168,8 +8153,8 @@
           "initials": "RF",
           "rank": 2,
           "lastRank": 2,
-          "total": 731,
-          "eventPoints": 55,
+          "total": 733,
+          "eventPoints": 57,
           "waiverPick": 3,
           "squad": [
             {
@@ -8265,8 +8250,8 @@
               "club": "AVL",
               "slot": 9,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 2
             },
             {
               "id": 79,
@@ -8345,8 +8330,8 @@
           "initials": "FP",
           "rank": 3,
           "lastRank": 3,
-          "total": 721,
-          "eventPoints": 72,
+          "total": 722,
+          "eventPoints": 73,
           "waiverPick": 2,
           "squad": [
             {
@@ -8422,8 +8407,7 @@
               "club": "CHE",
               "slot": 7,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 124,
@@ -8522,8 +8506,8 @@
           "initials": "DB",
           "rank": 4,
           "lastRank": 4,
-          "total": 683,
-          "eventPoints": 47,
+          "total": 694,
+          "eventPoints": 58,
           "waiverPick": 1,
           "squad": [
             {
@@ -8588,8 +8572,9 @@
               "club": "AVL",
               "slot": 6,
               "bench": false,
-              "awaitingKickoff": true,
-              "points": 0
+              "assists": 2,
+              "cleanSheets": 1,
+              "points": 11
             },
             {
               "id": 13,
@@ -8672,8 +8657,7 @@
               "club": "CHE",
               "slot": 14,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "points": 1
             },
             {
               "id": 52,
@@ -8683,8 +8667,9 @@
               "club": "AVL",
               "slot": 15,
               "bench": true,
-              "awaitingKickoff": true,
-              "points": 0
+              "goals": 2,
+              "cleanSheets": 1,
+              "points": 15
             }
           ],
           "squadGameweek": 16,
@@ -8752,7 +8737,7 @@
           "playerOutPhotoCode": 430871,
           "playerInDraftRank": 352,
           "playerOutDraftRank": 13,
-          "playerInPoints": 58,
+          "playerInPoints": 73,
           "playerOutPoints": 63,
           "kind": "Waiver"
         },
@@ -8865,7 +8850,7 @@
           "playerInDraftRank": 338,
           "playerOutDraftRank": 427,
           "playerInPoints": 83,
-          "playerOutPoints": 48,
+          "playerOutPoints": 55,
           "kind": "Waiver"
         },
         {
@@ -8881,7 +8866,7 @@
           "playerInDraftRank": 6,
           "playerOutDraftRank": 147,
           "playerInPoints": 43,
-          "playerOutPoints": 56,
+          "playerOutPoints": 58,
           "kind": "Waiver"
         },
         {
@@ -9008,8 +8993,8 @@
           "playerOutPhotoCode": 247632,
           "playerInDraftRank": 147,
           "playerOutDraftRank": 39,
-          "playerInPoints": 56,
-          "playerOutPoints": 71,
+          "playerInPoints": 58,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -9056,8 +9041,8 @@
           "playerOutPhotoCode": 98980,
           "playerInDraftRank": 427,
           "playerOutDraftRank": 256,
-          "playerInPoints": 48,
-          "playerOutPoints": 32,
+          "playerInPoints": 55,
+          "playerOutPoints": 33,
           "kind": "Waiver"
         },
         {
@@ -9104,7 +9089,7 @@
           "playerOutPhotoCode": 243298,
           "playerInDraftRank": 111,
           "playerOutDraftRank": 27,
-          "playerInPoints": 64,
+          "playerInPoints": 75,
           "playerOutPoints": 58,
           "kind": "Waiver"
         },
@@ -9248,7 +9233,7 @@
           "playerOutPhotoCode": 482616,
           "playerInDraftRank": 39,
           "playerOutDraftRank": 8,
-          "playerInPoints": 71,
+          "playerInPoints": 73,
           "playerOutPoints": 42,
           "kind": "Waiver"
         },
@@ -9280,7 +9265,7 @@
           "playerOutPhotoCode": 482973,
           "playerInDraftRank": 53,
           "playerOutDraftRank": 81,
-          "playerInPoints": 81,
+          "playerInPoints": 83,
           "playerOutPoints": 24,
           "kind": "Waiver"
         },
@@ -9409,7 +9394,7 @@
           "playerInDraftRank": 461,
           "playerOutDraftRank": 479,
           "playerInPoints": 82,
-          "playerOutPoints": 29,
+          "playerOutPoints": 37,
           "kind": "Waiver"
         },
         {
@@ -9425,7 +9410,7 @@
           "playerInDraftRank": 77,
           "playerOutDraftRank": 85,
           "playerInPoints": 57,
-          "playerOutPoints": 42,
+          "playerOutPoints": 43,
           "kind": "Waiver"
         },
         {
@@ -9537,7 +9522,7 @@
           "playerInDraftRank": 103,
           "playerOutDraftRank": 39,
           "playerInPoints": 35,
-          "playerOutPoints": 71,
+          "playerOutPoints": 73,
           "kind": "Waiver"
         },
         {
@@ -9701,7 +9686,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-21T15:30:17.692Z",
+      "updatedAt": "2026-12-22T03:21:30.308Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9709,6 +9694,7 @@
     }
   },
   "history": [
+    "2026-12-22",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
@@ -10906,7 +10892,7 @@
     },
     "16": {
       "A": {
-        "updatedAt": "2026-12-21T15:30:17.692Z",
+        "updatedAt": "2026-12-22T03:21:30.308Z",
         "teams": [
           {
             "id": 17374,
@@ -10915,15 +10901,15 @@
             "division": "A",
             "gameweekPoints": 45,
             "totalPoints": 760,
-            "benchPoints": 21
+            "benchPoints": 23
           },
           {
             "id": 157661,
             "name": "GoncaBots",
             "manager": "Gonçalo Miranda",
             "division": "A",
-            "gameweekPoints": 45,
-            "totalPoints": 747,
+            "gameweekPoints": 44,
+            "totalPoints": 746,
             "benchPoints": 3
           },
           {
@@ -10933,15 +10919,15 @@
             "division": "A",
             "gameweekPoints": 53,
             "totalPoints": 729,
-            "benchPoints": 4
+            "benchPoints": 5
           },
           {
             "id": 16948,
             "name": "Mike’s Cold One",
             "manager": "Miguel Silva",
             "division": "A",
-            "gameweekPoints": 51,
-            "totalPoints": 716,
+            "gameweekPoints": 55,
+            "totalPoints": 720,
             "benchPoints": 16
           },
           {
@@ -10949,22 +10935,22 @@
             "name": "CHANGE NAME",
             "manager": "Diogo Costa",
             "division": "A",
-            "gameweekPoints": 39,
-            "totalPoints": 709,
+            "gameweekPoints": 42,
+            "totalPoints": 712,
             "benchPoints": 17
           }
         ]
       },
       "B": {
-        "updatedAt": "2026-12-21T15:30:17.692Z",
+        "updatedAt": "2026-12-22T03:21:30.308Z",
         "teams": [
           {
             "id": 16602,
             "name": "TaGanhoFC",
             "manager": "Mauro Pereira",
             "division": "B",
-            "gameweekPoints": 69,
-            "totalPoints": 802,
+            "gameweekPoints": 71,
+            "totalPoints": 804,
             "benchPoints": 5
           },
           {
@@ -10981,18 +10967,18 @@
             "name": "Chelas City",
             "manager": "Tiago Ferreira",
             "division": "B",
-            "gameweekPoints": 30,
-            "totalPoints": 746,
-            "benchPoints": 20
+            "gameweekPoints": 32,
+            "totalPoints": 748,
+            "benchPoints": 21
           },
           {
             "id": 264049,
             "name": "CHINS FC",
             "manager": "João Crujo",
             "division": "B",
-            "gameweekPoints": 40,
-            "totalPoints": 671,
-            "benchPoints": 2
+            "gameweekPoints": 51,
+            "totalPoints": 682,
+            "benchPoints": 3
           },
           {
             "id": 39254,
@@ -11001,20 +10987,20 @@
             "division": "B",
             "gameweekPoints": 50,
             "totalPoints": 658,
-            "benchPoints": -1
+            "benchPoints": 1
           }
         ]
       },
       "C": {
-        "updatedAt": "2026-12-21T15:30:17.692Z",
+        "updatedAt": "2026-12-22T03:21:30.308Z",
         "teams": [
           {
             "id": 313847,
             "name": "Eusebiosempelota",
             "manager": "Henrique Peres",
             "division": "C",
-            "gameweekPoints": 62,
-            "totalPoints": 776,
+            "gameweekPoints": 64,
+            "totalPoints": 778,
             "benchPoints": 6
           },
           {
@@ -11024,15 +11010,15 @@
             "division": "C",
             "gameweekPoints": 78,
             "totalPoints": 748,
-            "benchPoints": 7
+            "benchPoints": 14
           },
           {
             "id": 334163,
             "name": "Booh Cě Tá",
             "manager": "Joel Farinha",
             "division": "C",
-            "gameweekPoints": 39,
-            "totalPoints": 737,
+            "gameweekPoints": 41,
+            "totalPoints": 739,
             "benchPoints": 5
           },
           {
@@ -11040,31 +11026,31 @@
             "name": "Fredddd",
             "manager": "frederico belchior",
             "division": "C",
-            "gameweekPoints": 41,
-            "totalPoints": 688,
-            "benchPoints": 11
+            "gameweekPoints": 42,
+            "totalPoints": 689,
+            "benchPoints": 12
           },
           {
             "id": 38169,
             "name": "Ninos",
             "manager": "Miguel Vilares",
             "division": "C",
-            "gameweekPoints": 35,
-            "totalPoints": 648,
+            "gameweekPoints": 48,
+            "totalPoints": 661,
             "benchPoints": 11
           }
         ]
       },
       "D": {
-        "updatedAt": "2026-12-21T15:30:17.692Z",
+        "updatedAt": "2026-12-22T03:21:30.308Z",
         "teams": [
           {
             "id": 130177,
             "name": "Imperial FC",
             "manager": "André Neto",
             "division": "D",
-            "gameweekPoints": 55,
-            "totalPoints": 815,
+            "gameweekPoints": 56,
+            "totalPoints": 816,
             "benchPoints": 7
           },
           {
@@ -11072,8 +11058,8 @@
             "name": "SportingCadafais",
             "manager": "Rodrigo Fernandes",
             "division": "D",
-            "gameweekPoints": 55,
-            "totalPoints": 731,
+            "gameweekPoints": 57,
+            "totalPoints": 733,
             "benchPoints": 13
           },
           {
@@ -11081,8 +11067,8 @@
             "name": "Grannies FC",
             "manager": "Filipe Pregal",
             "division": "D",
-            "gameweekPoints": 72,
-            "totalPoints": 721,
+            "gameweekPoints": 73,
+            "totalPoints": 722,
             "benchPoints": 1
           },
           {
@@ -11090,9 +11076,9 @@
             "name": "Boomxhakalaka",
             "manager": "Daniel Becker",
             "division": "D",
-            "gameweekPoints": 47,
-            "totalPoints": 683,
-            "benchPoints": 6
+            "gameweekPoints": 58,
+            "totalPoints": 694,
+            "benchPoints": 22
           }
         ]
       }
