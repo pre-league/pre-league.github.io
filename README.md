@@ -51,14 +51,15 @@ between English and European Portuguese, with the preference saved locally.
 Standings show GW, Bench and total points, place strips and legends. GW sums
 the current starting XI at each refresh, counting pending fixtures as zero.
 An incomplete XI or missing live score falls back to the official GW score.
-Bench shows substitute points. Season totals and ranks remain official.
+Bench shows substitute points. Season totals replace the official GW contribution
+with the live XI score, and the table ranks teams by the updated totals.
 
 - A grouped Home list with each division’s leader, season points and saved
   gameweek context, plus links to Stats, Records and community documentation.
 - Gameweek stats across connected leagues: Week's MVP (most GW team points),
   Absolute Leader (most season points), and Unlucky (most bench points).
   Joint winners are retained, and missing league/bench data is labelled.
-- Division standings, weekly highlights and official rank movement.
+- Division standings, weekly highlights and movement from the previous rank.
 - Promotion places in green, relegation places in red, and League A's trophy
   place in gold. Top two go up (except A), bottom two go down (except D).
   Status text stays in the legend, with no repeated badges beneath team names.
@@ -159,7 +160,6 @@ updates that UTC day's snapshot in `data/history/YYYY-MM-DD.json`.
 These daily files are not presented in the app. League fetch failures preserve
 previous standings and return a failing exit code; optional squad/transaction
 failures are reported separately. Each division retains its own update time.
-Player points are not summed to replace official team totals.
 
 The `weekly` field also retains one score record per team/division/gameweek
 for league History and the stats selector. It starts with the verified current

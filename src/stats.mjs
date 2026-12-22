@@ -4,13 +4,24 @@ import { sameManager } from './model.mjs';
 export function updateGameweekPoints(snapshot) {
   for (const league of Object.values(snapshot.divisions)) {
     if (!league.gameweek || league.stale) continue;
+    let changed = false;
     for (const team of league.teams) {
       if (team.squadGameweek !== league.gameweek) continue;
       const starters = team.squad?.filter(player => !player.bench);
       if (starters?.length !== 11) continue;
       const scores = starters.map(player => player.awaitingKickoff ? 0 : player.points);
-      if (scores.every(Number.isSafeInteger)) team.eventPoints = scores.reduce((sum, points) => sum + points, 0);
+      if (!scores.every(Number.isSafeInteger)) continue;
+      const points = scores.reduce((sum, score) => sum + score, 0);
+      if (points === team.eventPoints) continue;
+      team.total += points - team.eventPoints;
+      team.eventPoints = points;
+      changed = true;
     }
+    if (!changed) continue;
+    league.teams.sort((a, b) => b.total - a.total);
+    league.teams.forEach((team, index, teams) => {
+      team.rank = teams[index - 1]?.total === team.total ? teams[index - 1].rank : index + 1;
+    });
   }
 }
 

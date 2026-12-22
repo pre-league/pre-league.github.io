@@ -309,7 +309,7 @@ const portuguese = {
   "Standings": "Classificação",
   "Standings at GW {0}": "Classificação na jornada {0}",
   "Standings updated {0}": "Classificação atualizada a {0}",
-  "Standings use official team totals. Individual player points include the bench and are shown separately.": "A classificação usa os totais oficiais das equipas. Os pontos individuais dos jogadores incluem o banco e são apresentados à parte.",
+  "Season totals include the current starting XI’s gameweek points. Bench points are shown separately.": "O total da época inclui os pontos do onze titular da jornada atual. Os pontos do banco são apresentados à parte.",
   "Starting eleven and bench, with individual gameweek points": "Onze inicial e banco, com os pontos individuais da jornada",
   "Starting XI": "Onze inicial",
   "Stats": "Estatísticas",

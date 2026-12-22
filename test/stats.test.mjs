@@ -24,9 +24,32 @@ test('live GW counts only the current XI and keeps official points for incomplet
   club.squad[2].points = 0;
   updateGameweekPoints(snapshot);
   assert.equal(club.eventPoints, 15);
-  assert.equal(collectWeeklyRecords(snapshot)[10].A.teams[0].gameweekPoints, 15);
-  assert.equal(club.total, 500);
+  const record = collectWeeklyRecords(snapshot)[10].A.teams.find(row => row.id === club.id);
+  assert.equal(record.gameweekPoints, 15);
+  assert.equal(record.totalPoints, 445);
+  assert.equal(club.total, 445);
   assert.equal(incomplete.eventPoints, 60);
+  assert.equal(incomplete.total, 600);
+});
+
+test('live totals replace the GW once, reorder the table and share ranks on ties', () => {
+  const snapshot = structuredClone(sample);
+  const teams = snapshot.divisions.A.teams;
+  const club = teams[0];
+  club.squad = Array.from({ length: 11 }, () => ({ bench: false, points: 2 }));
+  club.total = 590;
+  club.eventPoints = 10;
+  club.lastRank = 2;
+  updateGameweekPoints(snapshot);
+  updateGameweekPoints(snapshot);
+  assert.deepEqual(teams.map(t => [t.id, t.total, t.rank]), [[1, 602, 1], [2, 600, 2]]);
+  club.squad[0].points = 0;
+  updateGameweekPoints(snapshot);
+  assert.deepEqual(teams.map(t => t.rank), [1, 1]);
+  club.squad[0].points = -1;
+  updateGameweekPoints(snapshot);
+  assert.deepEqual(teams.map(t => [t.id, t.total, t.rank]), [[2, 600, 1], [1, 599, 2]]);
+  assert.equal(club.lastRank, 2);
 });
 
 test('standings bench points preserve known totals and require four scored substitutes from the same week', () => {
