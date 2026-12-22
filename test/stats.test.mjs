@@ -1,12 +1,33 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectWeeklyRecords, combinedWeeklyRecords, documentedDivision, weeklyAwards, teamBenchPoints, leagueGameweek } from '../src/stats.mjs';
+import { collectWeeklyRecords, combinedWeeklyRecords, documentedDivision, weeklyAwards, teamBenchPoints, leagueGameweek, updateGameweekPoints } from '../src/stats.mjs';
 
 const team = (id, points, total, bench = [2, 3, 0, -1]) => ({ id, name: `Team ${id}`, manager: `Manager ${id}`, eventPoints: points, total, squadGameweek: 10, squad: bench.map((points, i) => ({ bench: true, slot: i + 12, points })) });
 const sample = { divisions: {
   A: { gameweek: 10, source: 'api', updatedAt: '2026-11-17', teams: [team(1, 70, 500), team(2, 60, 600)] },
   D: { gameweek: 10, source: 'api', updatedAt: '2026-11-17', teams: [team(3, 70, 450, [10, 0, 2, 1])] }
 } };
+
+test('live GW counts only the current XI and keeps official points for incomplete data', () => {
+  const snapshot = structuredClone(sample);
+  const [club, incomplete] = snapshot.divisions.A.teams;
+  club.squad.unshift(...Array.from({ length: 11 }, () => ({ bench: false, points: 2 })));
+  club.squad[0].points = -1;
+  club.squad[1] = { bench: false, points: null, awaitingKickoff: true };
+  club.squadGameweek = 9;
+  updateGameweekPoints(snapshot);
+  assert.equal(club.eventPoints, 70);
+  club.squadGameweek = 10;
+  club.squad[2].points = null;
+  updateGameweekPoints(snapshot);
+  assert.equal(club.eventPoints, 70);
+  club.squad[2].points = 0;
+  updateGameweekPoints(snapshot);
+  assert.equal(club.eventPoints, 15);
+  assert.equal(collectWeeklyRecords(snapshot)[10].A.teams[0].gameweekPoints, 15);
+  assert.equal(club.total, 500);
+  assert.equal(incomplete.eventPoints, 60);
+});
 
 test('standings bench points preserve known totals and require four scored substitutes from the same week', () => {
   assert.equal(teamBenchPoints(team(1, 50, 500), 10), 4);

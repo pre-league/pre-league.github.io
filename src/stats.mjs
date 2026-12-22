@@ -1,5 +1,19 @@
 import { sameManager } from './model.mjs';
 
+// Draft standings can lag behind the live player feed during a gameweek.
+export function updateGameweekPoints(snapshot) {
+  for (const league of Object.values(snapshot.divisions)) {
+    if (!league.gameweek || league.stale) continue;
+    for (const team of league.teams) {
+      if (team.squadGameweek !== league.gameweek) continue;
+      const starters = team.squad?.filter(player => !player.bench);
+      if (starters?.length !== 11) continue;
+      const scores = starters.map(player => player.awaitingKickoff ? 0 : player.points);
+      if (scores.every(Number.isSafeInteger)) team.eventPoints = scores.reduce((sum, points) => sum + points, 0);
+    }
+  }
+}
+
 export function teamBenchPoints(team, gameweek) {
   if (Number.isSafeInteger(team.benchPoints)) return team.benchPoints;
   const bench = team.squadGameweek === gameweek ? team.squad?.filter(player => player.bench) : null;

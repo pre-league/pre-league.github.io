@@ -729,7 +729,7 @@ html { scroll-padding-bottom: 24px; }
 [data-design="flashscore"] :is(.up, .promotion) { color: var(--promotion); }
 [data-design="flashscore"] .big-score { color: var(--text); font-variant-numeric: tabular-nums; }
 [data-design="flashscore"] .lineup-pitch { background: #001e28; border-color: #ffffff30; }
-[data-design="flashscore"] .lineup-pitch .pitch-player-name { padding: 2px 4px; border-radius: 3px; background: var(--masthead); color: white; font-weight: 650; }
+[data-design="flashscore"] .lineup-pitch .pitch-player-name { margin-top: 0; padding: 2px 4px; border-radius: 4px; background: #000c13; color: white; font-weight: 650; }
 
 .pitch-event :is(svg + svg, .swap-in, .swap-out) { display: none; }
 .yellowCards { color: #ffce24; }
@@ -779,7 +779,7 @@ html { scroll-padding-bottom: 24px; }
 [data-design="flashscore"] {
   .pitch-portrait .player-avatar { border-radius: 0; background: transparent; }
   .pitch-portrait .player-avatar:has(img) svg { display: none; }
-  .pitch-portrait .player-headshot { width: 140%; top: -2%; }
+  .pitch-portrait .player-headshot { width: 213%; top: -6%; }
   .pitch-score { top: auto; bottom: 0; color: white; border-radius: 4px; background: #078338; }
   .pitch-score.red { background: #d90000; }
   .pitch-score.yellow { background: #ff9000; color: #151515; }

@@ -48,8 +48,10 @@ Transfers / History. Existing `overview` and numeric team URLs still work.
 Search finds clubs and managers across current and historical leagues.
 The header’s EN/PT indicator names the current language. The flag switches
 between English and European Portuguese, with the preference saved locally.
-Standings show GW, Bench and total points, place strips and legends. Bench is
-the gameweek substitute total. Unavailable scores show a dash.
+Standings show GW, Bench and total points, place strips and legends. GW sums
+the current starting XI at each refresh, counting pending fixtures as zero.
+An incomplete XI or missing live score falls back to the official GW score.
+Bench shows substitute points. Season totals and ranks remain official.
 
 - A grouped Home list with each division’s leader, season points and saved
   gameweek context, plus links to Stats, Records and community documentation.

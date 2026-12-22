@@ -1,5 +1,5 @@
 import { normalizeLeague, normalizeSquad, normalizeTransactions } from '../src/model.mjs';
-import { collectWeeklyRecords } from '../src/stats.mjs';
+import { collectWeeklyRecords, updateGameweekPoints } from '../src/stats.mjs';
 
 export async function refreshData(config, previous, getJson, now) {
   for (const division of config.divisions) {
@@ -53,6 +53,7 @@ export async function refreshData(config, previous, getJson, now) {
     }
     result.divisions[division.key] = league;
   }
+  updateGameweekPoints(result);
   result.weekly = collectWeeklyRecords(result);
   return result;
 }

@@ -4,7 +4,7 @@ import { escapeHtml as e, newestTransactionFirst, playerRoute, standingPlace } f
 import { renderLineup, renderPlayerAvatar, handleHeadshotError } from './lineup.mjs';
 import { renderWelcome, renderStats, renderArchive, leagueEmblem } from './pages.mjs';
 import { t, language, setLanguage, number, formatDate, leagueLabel, gameweekLabel, teamCount } from './locale.mjs';
-import { combinedWeeklyRecords, documentedDivision, teamBenchPoints, leagueGameweek } from './stats.mjs';
+import { combinedWeeklyRecords, documentedDivision, teamBenchPoints, leagueGameweek, updateGameweekPoints } from './stats.mjs';
 import { bindScorePlot, clubTabs, clubWeeks, renderClubStats, clubForTeam, clubBrandTeam, clubRoute, historicalLeagueRoute, getClubSeason, getHistoricalLeague, renderClubGameweeks, renderClubIdentity, renderClubSeason, renderHistoricalLeague } from './clubs.mjs';
 
 const app = document.querySelector('#app');
@@ -492,6 +492,7 @@ async function start() {
   const responses = await Promise.all(['./data/config.json', './data/latest.json'].map(path => fetch(path, { cache: 'no-cache' })));
   if (responses.some(response => !response.ok)) throw new Error('Data unavailable');
   [config, latest] = await Promise.all(responses.map(response => response.json()));
+  updateGameweekPoints(latest);
   community = await fetch('./data/community.json').then(response => response.ok ? response.json() : community).catch(() => community);
   documented = Object.fromEntries(config.divisions.map(division => [division.key, documentedDivision(community, division.key, config.season)]).filter(([, league]) => league));
   window.addEventListener('hashchange', () => {
