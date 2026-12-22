@@ -36,6 +36,7 @@
               "club": "ARS",
               "slot": 2,
               "bench": false,
+              "yellowCards": 1,
               "assists": 1,
               "points": 3
             },
@@ -57,6 +58,7 @@
               "club": "LIV",
               "slot": 4,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -77,6 +79,7 @@
               "club": "LIV",
               "slot": 6,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -199,6 +202,7 @@
               "club": "EVE",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -457,6 +461,7 @@
               "club": "CHE",
               "slot": 9,
               "bench": false,
+              "substitution": "in",
               "points": 1
             },
             {
@@ -489,6 +494,7 @@
               "club": "LIV",
               "slot": 12,
               "bench": true,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -509,6 +515,7 @@
               "club": "ARS",
               "slot": 14,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -589,6 +596,7 @@
               "club": "LIV",
               "slot": 5,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -660,6 +668,7 @@
               "club": "BRE",
               "slot": 12,
               "bench": true,
+              "redCards": 1,
               "points": -4
             },
             {
@@ -3606,6 +3615,7 @@
               "club": "MUN",
               "slot": 5,
               "bench": false,
+              "substitution": "in",
               "points": 1
             },
             {
@@ -3692,6 +3702,7 @@
               "club": "ARS",
               "slot": 13,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -3749,6 +3760,7 @@
               "club": "ARS",
               "slot": 2,
               "bench": false,
+              "yellowCards": 1,
               "assists": 1,
               "points": 3
             },
@@ -3917,6 +3929,7 @@
               "club": "HUL",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 0
             },
             {
@@ -3948,6 +3961,8 @@
               "club": "LIV",
               "slot": 4,
               "bench": false,
+              "substitution": "in",
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -3958,6 +3973,7 @@
               "club": "ARS",
               "slot": 5,
               "bench": false,
+              "substitution": "in",
               "points": 2
             },
             {
@@ -4040,6 +4056,7 @@
               "club": "LIV",
               "slot": 13,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -4050,6 +4067,7 @@
               "club": "ARS",
               "slot": 14,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -4087,6 +4105,7 @@
               "club": "LIV",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -4128,6 +4147,7 @@
               "club": "LIV",
               "slot": 5,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -4259,6 +4279,7 @@
               "club": "EVE",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -4378,6 +4399,7 @@
               "club": "BRE",
               "slot": 12,
               "bench": true,
+              "redCards": 1,
               "points": -4
             },
             {
@@ -5876,6 +5898,7 @@
               "club": "LIV",
               "slot": 3,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -5974,6 +5997,7 @@
               "club": "BRE",
               "slot": 12,
               "bench": true,
+              "redCards": 1,
               "points": -4
             },
             {
@@ -6031,6 +6055,7 @@
               "club": "LIV",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -6041,6 +6066,7 @@
               "club": "LEE",
               "slot": 2,
               "bench": false,
+              "yellowCards": 1,
               "cleanSheets": 1,
               "points": 5
             },
@@ -6150,6 +6176,7 @@
               "club": "AVL",
               "slot": 12,
               "bench": true,
+              "yellowCards": 1,
               "cleanSheets": 1,
               "points": 7
             },
@@ -6218,6 +6245,7 @@
               "club": "ARS",
               "slot": 2,
               "bench": false,
+              "yellowCards": 1,
               "assists": 1,
               "points": 3
             },
@@ -6292,6 +6320,7 @@
               "club": "BRE",
               "slot": 9,
               "bench": false,
+              "substitution": "in",
               "points": 2
             },
             {
@@ -6334,6 +6363,7 @@
               "club": "SUN",
               "slot": 13,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -6412,6 +6442,7 @@
               "club": "LIV",
               "slot": 4,
               "bench": false,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -6610,6 +6641,7 @@
               "club": "MUN",
               "slot": 6,
               "bench": false,
+              "substitution": "in",
               "points": 2
             },
             {
@@ -6640,6 +6672,7 @@
               "club": "ARS",
               "slot": 9,
               "bench": false,
+              "yellowCards": 1,
               "goals": 1,
               "points": 6
             },
@@ -6693,6 +6726,7 @@
               "club": "ARS",
               "slot": 14,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -8024,6 +8058,7 @@
               "club": "ARS",
               "slot": 4,
               "bench": false,
+              "yellowCards": 1,
               "assists": 1,
               "points": 3
             },
@@ -8240,6 +8275,7 @@
               "club": "CRY",
               "slot": 8,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -8284,6 +8320,7 @@
               "club": "EVE",
               "slot": 12,
               "bench": true,
+              "yellowCards": 1,
               "points": 1
             },
             {
@@ -8315,6 +8352,7 @@
               "club": "MCI",
               "slot": 15,
               "bench": true,
+              "yellowCards": 1,
               "cleanSheets": 1,
               "points": 5
             }
@@ -8342,6 +8380,7 @@
               "club": "LIV",
               "slot": 1,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -8363,6 +8402,7 @@
               "club": "NEW",
               "slot": 3,
               "bench": false,
+              "substitution": "in",
               "points": 2
             },
             {
@@ -8462,6 +8502,7 @@
               "club": "BRE",
               "slot": 12,
               "bench": true,
+              "redCards": 1,
               "points": -4
             },
             {
@@ -8482,6 +8523,7 @@
               "club": "ARS",
               "slot": 14,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -8540,6 +8582,7 @@
               "club": "TOT",
               "slot": 3,
               "bench": false,
+              "substitution": "in",
               "points": 3
             },
             {
@@ -8550,6 +8593,7 @@
               "club": "LIV",
               "slot": 4,
               "bench": false,
+              "yellowCards": 1,
               "points": 3
             },
             {
@@ -8647,6 +8691,7 @@
               "club": "ARS",
               "slot": 13,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -8667,6 +8712,7 @@
               "club": "AVL",
               "slot": 15,
               "bench": true,
+              "yellowCards": 1,
               "goals": 2,
               "cleanSheets": 1,
               "points": 15

@@ -52,6 +52,11 @@ export function normalizeSquad(data, bootstrap, live) {
     ? new Set(live.fixtures.filter(fixture => fixture.started).flatMap(fixture => [fixture.team_h, fixture.team_a])) : null;
   const seen = new Set();
   const slots = new Set();
+  const substitutions = new Map();
+  for (const sub of data.subs ?? []) {
+    substitutions.set(sub.element_in, 'in');
+    substitutions.set(sub.element_out, 'out');
+  }
   return data.picks.map(pick => {
     integer(pick.element, 'player ID', 1);
     integer(pick.position, 'squad slot', 1);
@@ -66,6 +71,9 @@ export function normalizeSquad(data, bootstrap, live) {
       position: ({ 1: 'GK', 2: 'DEF', 3: 'MID', 4: 'FWD' })[player.element_type] ?? '—',
       club: text(clubs.get(player.team) ?? '—', 'club'),
       slot: pick.position, bench: pick.position > 11,
+      ...(substitutions.has(player.id) && { substitution: substitutions.get(player.id) }),
+      ...(stats?.yellow_cards > 0 && { yellowCards: integer(stats.yellow_cards, 'yellow cards', 1) }),
+      ...(stats?.red_cards > 0 && { redCards: integer(stats.red_cards, 'red cards', 1) }),
       ...(startedClubs && !startedClubs.has(player.team) && { awaitingKickoff: true }),
       ...(stats?.goals_scored > 0 && { goals: integer(stats.goals_scored, 'goals', 1) }),
       ...(stats?.assists > 0 && { assists: integer(stats.assists, 'assists', 1) }),

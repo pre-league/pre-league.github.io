@@ -1,5 +1,9 @@
 const portuguese = {
   "Top scorer": "Melhor pontuador",
+  "Yellow cards": "Cartões amarelos",
+  "Red cards": "Cartões vermelhos",
+  "Substituted in": "Entrou",
+  "Substituted out": "Saiu",
   "Players": "Jogadores",
   "Superstars": "Estrelas",
   "All leagues": "Todas as ligas",

@@ -117,7 +117,10 @@ export function renderPlayerAvatar(photoCode, goalkeeper = false) {
   return `<span class="player-avatar${goalkeeper ? ' goalkeeper' : ''}" aria-hidden="true">${shirt}${photo}</span>`;
 }
 
+const card = '<rect x="6" y="4" width="12" height="16" rx="2"/>';
 const pitchEvents = [
+  ['yellowCards', 'Yellow cards', card],
+  ['redCards', 'Red cards', card],
   ['goals', 'Goals', '<circle cx="12" cy="12" r="10.5"/><path class="pitch-icon-detail" d="m12 7 5 3.6-2 5.9H9l-2-5.9zM8 3.5 12 2l4 1.5-4 2zM2.6 10l3-3.2-.4 5-2.6 1.6zm18.8 0-3-3.2.4 5 2.6 1.6zM5.6 18l4.2.3 1.4 3.3-4.4-1.5zm12.8 0-4.2.3-1.4 3.3 4.4-1.5z"/>'],
   ['assists', 'Assists', '<g transform="rotate(-18 12 12)"><path d="M2 8.5c0-1 .6-1.5 1.4-1.5l2.3 1.7c1.5.9 3.2.3 4.2-1.8l1.2-2 2.4 1.3c.3 3.5 2.9 5.5 6.7 6.6 1.6.4 2.5 1.5 2.5 3 0 1.2-1.4 2-3.3 2H2zm1.5 10h3v2.2h-3zm5 0H11v2H8.5zm8.5 0h3v2h-3z"/><path class="pitch-icon-detail" d="m11 8.7 3-1 .6 1.5-3 1zm2 2.5 3-1 .6 1.5-3 1z"/></g>'],
   ['cleanSheets', 'Clean sheets', '<path d="M7 17c-1.4-1-2.8-3.1-4.8-6.3-.9-1.5.8-2.9 2-1.8L7 11.5l-1-7c-.3-1.9 2.2-2.3 2.5-.5l1 5.5h.7l-.6-7c-.2-1.9 2.5-2.1 2.7-.2l.6 7h.7l.2-6.6c.1-1.8 2.6-1.7 2.6.1l-.2 6.8.7.1.9-4.6c.4-1.7 2.8-1.3 2.5.5l-1.2 7.1c-.3 2-1 3.3-2.2 4.5H7zm.1 1.5h10.2V22H7.1z"/>']
@@ -125,16 +128,22 @@ const pitchEvents = [
 
 function playerToken(player, key, topScore) {
   const score = player.points;
-  const scoreClass = score == null ? 'unknown' : score <= 2 ? 'red' : score <= 5 ? 'yellow' : score <= 9 ? 'green' : 'blue';
   const star = Number.isFinite(score) && score === topScore ? `<span class="pitch-star" role="img" aria-label="${t("Top scorer")}" title="${t("Top scorer")}">★</span>` : '';
+  const scoreClass = star ? 'blue' : score == null ? 'unknown' : score <= 2 ? 'red' : score <= 5 ? 'yellow' : 'green';
   const badge = player.awaitingKickoff ? '' : `<span class="pitch-score ${scoreClass}"><span class="sr-only">${t("Gameweek points: ")}</span>${points(player)}<span class="sr-only">${t(" points")}</span>${star}</span>`;
-  const events = pitchEvents.map(([field, label, icon]) => {
+  let events = pitchEvents.map(([field, label, icon]) => {
     if (field === 'cleanSheets' && player.position === 'FWD') return '';
     const count = player[field];
     if (!Number.isSafeInteger(count) || count < 1) return '';
     const description = `${t(label)}: ${number(count)}`;
-    return `<span class="pitch-event ${field}" role="img" aria-label="${description}" title="${description}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${icon}</svg>${number(count)}</span>`;
+    const symbol = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${icon}</svg>`;
+    const repeats = count <= 4 ? symbol.repeat(count - 1) : '';
+    return `<span class="pitch-event ${field}" role="img" aria-label="${description}" title="${description}">${symbol}${repeats}<span class="event-count${count === 1 ? ' single' : count > 4 ? ' overflow' : ''}">${number(count)}</span></span>`;
   }).join('');
+  if (player.substitution === 'in' || player.substitution === 'out') {
+    const label = t(player.substitution === 'in' ? 'Substituted in' : 'Substituted out');
+    events += `<span class="pitch-event sub-${player.substitution}" role="img" aria-label="${label}" title="${label}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="sub-arrow" d="M5 12h14m-6-6 6 6-6 6"/><path class="swap-in" d="M3 11a9 9 0 0 1 16-4l1 2m0-5v5h-5"/><path class="swap-out" d="M21 13a9 9 0 0 1-16 4l-1-2m0 5v-5h5"/></svg></span>`;
+  }
   return `<li class="pitch-player"><a href="${playerRoute(player.id, player.photoCode, key)}"><span class="pitch-portrait">${renderPlayerAvatar(player.photoCode, player.position === 'GK')}${badge}</span><strong class="pitch-player-name" title="${e(player.name)}">${e(player.name)}</strong><span class="pitch-player-club">${e(player.club)}<span class="sr-only"> · ${e(t(player.position))}</span></span>${events ? `<span class="pitch-events">${events}</span>` : ''}</a></li>`;
 }
 

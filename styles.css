@@ -728,5 +728,82 @@ html { scroll-padding-bottom: 24px; }
 [data-design="flashscore"] .trophy-row .rank-number { background: #ffcd00; color: var(--bg); }
 [data-design="flashscore"] :is(.up, .promotion) { color: var(--promotion); }
 [data-design="flashscore"] .big-score { color: var(--text); font-variant-numeric: tabular-nums; }
-[data-design="flashscore"] .lineup-pitch { background: repeating-linear-gradient(0deg, #23593c 0 10%, #296343 10% 20%); }
+[data-design="flashscore"] .lineup-pitch { background: #001e28; border-color: #ffffff30; }
 [data-design="flashscore"] .lineup-pitch .pitch-player-name { padding: 2px 4px; border-radius: 3px; background: var(--masthead); color: white; font-weight: 650; }
+
+.pitch-event :is(svg + svg, .swap-in, .swap-out) { display: none; }
+.yellowCards { color: #ffce24; }
+.redCards { color: #ff5252; }
+.sub-in, .swap-in { color: #12be81; }
+.sub-out, .swap-out { color: #f45b55; }
+.sub-out .sub-arrow { transform: rotate(180deg); transform-origin: center; }
+[data-design="fantasy"] .sub-arrow { transform: rotate(-90deg); transform-origin: center; }
+[data-design="fantasy"] .sub-out .sub-arrow { transform: rotate(90deg); }
+
+:is([data-design="fotmob"], [data-design="flashscore"]) {
+  .bench-players { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 4px; }
+  .bench-players .pitch-player { max-width: none; }
+  .pitch-player > a { position: relative; }
+  .pitch-events {
+    position: absolute; inset: 0 0 auto; margin: auto;
+    width: min(100%, var(--portrait-size) * 1.65); height: var(--portrait-size);
+    --icon: max(13px, var(--portrait-size) * .34);
+  }
+  .pitch-event { min-height: 0; padding: 0; gap: 0; }
+  .pitch-event svg { width: var(--icon); height: var(--icon); }
+  .event-count.single { display: none; }
+}
+
+[data-design="fotmob"] {
+  .lineup-pitch { background: #1e1e1e; border-color: transparent; }
+  .field-markings { color: #ffffff0d; }
+  .pitch-portrait .player-avatar { background: #444; }
+  .pitch-score.blue { background: #13a5ff; }
+  .pitch-score.yellow { background: #ff953c; }
+  .pitch-event { position: absolute; --event-bg: white; color: #222; background: transparent; }
+  .pitch-event svg { background: white; border-radius: 50%; }
+  .pitch-event svg + svg { display: block; margin-left: calc(var(--icon) * -.4); }
+  .event-count:not(.overflow) { display: none; }
+  .event-count.overflow { background: white; }
+  .sub-in, .sub-out { top: -3%; left: 12%; }
+  .sub-in svg, .sub-out svg { color: white; border: 2px solid; background: #009761; }
+  .sub-out svg { background: #e75650; }
+  .yellowCards, .redCards { top: 33%; left: 6%; color: #ffca13; }
+  .redCards { color: #e53935; }
+  .yellowCards ~ .redCards { left: 17%; }
+  .cleanSheets { top: 33%; right: 6%; }
+  .assists { bottom: 0; left: 12%; }
+  .goals { bottom: 0; right: 12%; }
+}
+
+[data-design="flashscore"] {
+  .pitch-portrait .player-avatar { border-radius: 0; background: transparent; }
+  .pitch-portrait .player-avatar:has(img) svg { display: none; }
+  .pitch-portrait .player-headshot { width: 140%; top: -2%; }
+  .pitch-score { top: auto; bottom: 0; color: white; border-radius: 4px; background: #078338; }
+  .pitch-score.red { background: #d90000; }
+  .pitch-score.yellow { background: #ff9000; color: #151515; }
+  .pitch-score.unknown { background: #384d52; }
+  .pitch-score.blue { background: #004bfa; }
+  .pitch-star { position: absolute; right: -2px; bottom: 82%; color: #357aff; }
+  .pitch-events { flex-flow: column nowrap; align-items: flex-start; justify-content: flex-end; gap: 1px; }
+  .pitch-event { position: relative; --event-bg: #000c13; border-radius: 4px; box-shadow: 0 0 0 1px #ffffff50; }
+  .cleanSheets { position: absolute; bottom: calc(var(--icon) + 1px); right: 0; }
+  .pitch-events:has(.cleanSheets):not(:has(.goals, .assists, .sub-in, .sub-out)) :is(.yellowCards, .redCards) { bottom: calc(var(--icon) + 1px); }
+  .pitch-player a:has(.cleanSheets) .pitch-star { position: static; color: white; }
+  .event-count { position: absolute; left: 65%; bottom: 62%; background: #506069; padding: 1px 3px; border-radius: 3px; color: white; }
+  .sub-arrow { display: none; }
+  .pitch-event :is(.swap-in, .swap-out) { display: block; }
+  .sub-out svg { transform: rotate(180deg); }
+  .bench-players .pitch-player { --portrait-size: clamp(36px, 10vw, 48px); text-align: left; }
+  .bench-players a { display: grid; grid-template-columns: calc(var(--portrait-size) * 1.55) minmax(0, auto) 1fr; align-items: center; gap: 0 4px; }
+  .bench-players .pitch-portrait { display: contents; }
+  .bench-players .player-avatar { grid-row: 1 / 3; }
+  .bench-players .pitch-score { position: static; grid-area: 1 / 3; height: 1.4em; justify-self: start; }
+  .bench-players .pitch-player-name { grid-area: 1 / 2; margin: 0; }
+  .bench-players .pitch-player-club { grid-area: 2 / 2 / 3 / 4; }
+  .bench-players .pitch-events { width: calc(var(--portrait-size) * 1.55); margin: 0; }
+  .bench-players .pitch-player-club:has(+ .pitch-events :is(.sub-in, .sub-out)) { padding-left: 19px; }
+  .bench-players :is(.sub-in, .sub-out) { position: absolute; left: calc(100% + 4px); top: 75%; transform: translateY(-50%); background: transparent; box-shadow: none; }
+  .bench-players :is(.sub-in, .sub-out) svg { width: 15px; height: 15px; }
+}

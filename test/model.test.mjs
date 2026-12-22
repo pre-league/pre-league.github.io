@@ -27,6 +27,17 @@ test('rejects mismatched leagues, orphan standings, duplicates and invalid score
   }
 });
 
+test('Draft subs identify both sides of the swap and live stats supply cards', () => {
+  const picks = [{ element: 1, position: 1 }, { element: 2, position: 12 }];
+  const elements = picks.map(({ element: id }) => ({ id, web_name: 'Player' }));
+  const subs = [{ element_in: 1, element_out: 2 }];
+  const [starter, bench] = normalizeSquad({ picks, subs }, { elements }, {
+    elements: { 1: { stats: { yellow_cards: 1, red_cards: 0 } }, 2: { stats: { red_cards: 1 } } }
+  });
+  assert.deepEqual([starter.substitution, bench.substitution], ['in', 'out']);
+  assert.deepEqual([starter.yellowCards, starter.redCards, bench.redCards], [1, undefined, 1]);
+});
+
 test('missing player scores remain unknown; zero and negative scores are retained', () => {
   const picks = { picks: [
     { element: 1, position: 1 }, { element: 2, position: 2 }, { element: 3, position: 12 }

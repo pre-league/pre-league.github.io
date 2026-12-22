@@ -153,6 +153,7 @@ test('the top scorer star follows the best known starting score, including ties'
   assert.equal(view().match(/class="pitch-star"/g)?.length, 1);
   players[1].points = -1;
   assert.equal(view().match(/class="pitch-star"/g)?.length, 2);
+  assert.equal(view().match(/class="pitch-score blue"/g)?.length, 2);
   assert.doesNotMatch(view().split('class="bench-heading"')[1], /class="pitch-star"/);
 });
 
@@ -170,13 +171,23 @@ test('pending fixtures have blank scores on the pitch, bench and list and cannot
 });
 
 test('pitch badges use inclusive score bands and only show recorded events', () => {
-  for (const [points, color] of [[null, 'unknown'], [-1, 'red'], [2, 'red'], [3, 'yellow'], [5, 'yellow'], [6, 'green'], [9, 'green'], [10, 'blue']]) {
-    const html = renderLineup({ squad: [{ ...squad[0], points, goals: 2, assists: 0, cleanSheets: 1 }] });
+  for (const [points, color] of [[null, 'unknown'], [-1, 'red'], [2, 'red'], [3, 'yellow'], [5, 'yellow'], [6, 'green'], [9, 'green'], [10, 'green']]) {
+    const html = renderLineup({ squad: [{ ...squad[0], points, goals: 2, assists: 0, cleanSheets: 1 }, { ...squad[1], points: 12 }] });
+    assert.equal(html.match(/class="pitch-score blue"/g)?.length, 1);
     assert.ok(html.includes(`class="pitch-score ${color}"`));
     assert.match(html, /aria-label="Goals: 2"/);
     assert.match(html, /aria-label="Clean sheets: 1"/);
     assert.doesNotMatch(html, /class="pitch-event assists"/);
   }
+});
+
+test('cards and automatic substitutions are labelled on the pitch and bench', () => {
+  const [pitch, bench] = renderLineup({ squad: [
+    { ...squad[1], yellowCards: 1, substitution: 'in' },
+    { ...squad[12], redCards: 1, substitution: 'out' }
+  ] }).split('class="bench-heading"');
+  assert.match(pitch, /aria-label="Yellow cards: 1".*aria-label="Substituted in"/);
+  assert.match(bench, /aria-label="Red cards: 1".*aria-label="Substituted out"/);
 });
 
 test('headshots use a fixed official image host and keep a fallback for missing photos', () => {
