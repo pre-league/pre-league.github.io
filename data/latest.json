@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-23T19:59:08.103Z",
+  "lastAttemptAt": "2026-12-24T02:41:35.220Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -3543,7 +3543,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-23T19:59:08.103Z",
+      "updatedAt": "2026-12-24T02:41:35.220Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -5847,7 +5847,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-23T19:59:08.103Z",
+      "updatedAt": "2026-12-24T02:41:35.220Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -7995,7 +7995,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-23T19:59:08.103Z",
+      "updatedAt": "2026-12-24T02:41:35.220Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9732,7 +9732,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-23T19:59:08.103Z",
+      "updatedAt": "2026-12-24T02:41:35.220Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9740,6 +9740,7 @@
     }
   },
   "history": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -10939,7 +10940,7 @@
     },
     "16": {
       "A": {
-        "updatedAt": "2026-12-23T19:59:08.103Z",
+        "updatedAt": "2026-12-24T02:41:35.220Z",
         "teams": [
           {
             "id": 17374,
@@ -10989,7 +10990,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-23T19:59:08.103Z",
+        "updatedAt": "2026-12-24T02:41:35.220Z",
         "teams": [
           {
             "id": 16602,
@@ -11039,7 +11040,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-23T19:59:08.103Z",
+        "updatedAt": "2026-12-24T02:41:35.220Z",
         "teams": [
           {
             "id": 313847,
@@ -11089,7 +11090,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-23T19:59:08.103Z",
+        "updatedAt": "2026-12-24T02:41:35.220Z",
         "teams": [
           {
             "id": 130177,
