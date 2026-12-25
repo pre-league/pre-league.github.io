@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-25T13:53:31.011Z",
+  "lastAttemptAt": "2026-12-25T19:52:36.480Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -886,6 +886,22 @@
         }
       ],
       "transactions": [
+        {
+          "id": 28536675,
+          "teamId": 17374,
+          "gameweek": 17,
+          "playerInId": 399,
+          "playerOutId": 86,
+          "playerIn": "Cherki",
+          "playerOut": "Lewis-Potter",
+          "playerInPhotoCode": 466052,
+          "playerOutPhotoCode": 249231,
+          "playerInDraftRank": 17,
+          "playerOutDraftRank": 137,
+          "playerInPoints": 60,
+          "playerOutPoints": 73,
+          "kind": "Free agent"
+        },
         {
           "id": 28532839,
           "teamId": 15016,
@@ -3655,7 +3671,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T13:53:31.011Z",
+      "updatedAt": "2026-12-25T19:52:36.480Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -5991,7 +6007,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T13:53:31.011Z",
+      "updatedAt": "2026-12-25T19:52:36.480Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -8219,7 +8235,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T13:53:31.011Z",
+      "updatedAt": "2026-12-25T19:52:36.480Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9956,7 +9972,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T13:53:31.011Z",
+      "updatedAt": "2026-12-25T19:52:36.480Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -11125,7 +11141,7 @@
     },
     "16": {
       "A": {
-        "updatedAt": "2026-12-25T13:53:31.011Z",
+        "updatedAt": "2026-12-25T19:52:36.480Z",
         "teams": [
           {
             "id": 17374,
@@ -11175,7 +11191,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-25T13:53:31.011Z",
+        "updatedAt": "2026-12-25T19:52:36.480Z",
         "teams": [
           {
             "id": 16602,
@@ -11225,7 +11241,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-25T13:53:31.011Z",
+        "updatedAt": "2026-12-25T19:52:36.480Z",
         "teams": [
           {
             "id": 313847,
@@ -11275,7 +11291,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-25T13:53:31.011Z",
+        "updatedAt": "2026-12-25T19:52:36.480Z",
         "teams": [
           {
             "id": 130177,
