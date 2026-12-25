@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-25T02:36:59.900Z",
+  "lastAttemptAt": "2026-12-25T13:53:31.011Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -886,6 +886,118 @@
         }
       ],
       "transactions": [
+        {
+          "id": 28532839,
+          "teamId": 15016,
+          "gameweek": 17,
+          "playerInId": 412,
+          "playerOutId": 529,
+          "playerIn": "Lammens",
+          "playerOut": "Roefs",
+          "playerInPhotoCode": 465247,
+          "playerOutPhotoCode": 498016,
+          "playerInDraftRank": 263,
+          "playerOutDraftRank": 248,
+          "playerInPoints": 31,
+          "playerOutPoints": 58,
+          "kind": "Free agent"
+        },
+        {
+          "id": 28527256,
+          "teamId": 16948,
+          "gameweek": 17,
+          "playerInId": 526,
+          "playerOutId": 170,
+          "playerIn": "Solanke",
+          "playerOut": "Emegha",
+          "playerInPhotoCode": 154566,
+          "playerOutPhotoCode": 503037,
+          "playerInDraftRank": 107,
+          "playerOutDraftRank": 365,
+          "playerInPoints": 37,
+          "playerOutPoints": 28,
+          "kind": "Free agent"
+        },
+        {
+          "id": 27878299,
+          "teamId": 15016,
+          "gameweek": 17,
+          "playerInId": 53,
+          "playerOutId": 67,
+          "playerIn": "Manzambi",
+          "playerOut": "Rayan",
+          "playerInPhotoCode": 614071,
+          "playerOutPhotoCode": 499604,
+          "playerInDraftRank": 111,
+          "playerOutDraftRank": 48,
+          "playerInPoints": 75,
+          "playerOutPoints": 43,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27759640,
+          "teamId": 16948,
+          "gameweek": 17,
+          "playerInId": 230,
+          "playerOutId": 61,
+          "playerIn": "Branthwaite",
+          "playerOut": "Truffert",
+          "playerInPhotoCode": 480455,
+          "playerOutPhotoCode": 494521,
+          "playerInDraftRank": 195,
+          "playerOutDraftRank": 117,
+          "playerInPoints": 64,
+          "playerOutPoints": 48,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27759639,
+          "teamId": 16948,
+          "gameweek": 17,
+          "playerInId": 28,
+          "playerOutId": 57,
+          "playerIn": "Martinez",
+          "playerOut": "Petrović",
+          "playerInPhotoCode": 98980,
+          "playerOutPhotoCode": 457569,
+          "playerInDraftRank": 256,
+          "playerOutDraftRank": 435,
+          "playerInPoints": 33,
+          "playerOutPoints": 49,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27759638,
+          "teamId": 16948,
+          "gameweek": 17,
+          "playerInId": 105,
+          "playerOutId": 377,
+          "playerIn": "Anthony",
+          "playerOut": "Munoz",
+          "playerInPhotoCode": 444180,
+          "playerOutPhotoCode": 551499,
+          "playerInDraftRank": 113,
+          "playerOutDraftRank": 54,
+          "playerInPoints": 56,
+          "playerOutPoints": 44,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27712952,
+          "teamId": 17374,
+          "gameweek": 17,
+          "playerInId": 31,
+          "playerOutId": 358,
+          "playerIn": "Konsa",
+          "playerOut": "Kerkez",
+          "playerInPhotoCode": 199798,
+          "playerOutPhotoCode": 544877,
+          "playerInDraftRank": 458,
+          "playerOutDraftRank": 157,
+          "playerInPoints": 63,
+          "playerOutPoints": 44,
+          "kind": "Waiver"
+        },
         {
           "id": 27618702,
           "teamId": 15016,
@@ -3543,7 +3655,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T02:36:59.900Z",
+      "updatedAt": "2026-12-25T13:53:31.011Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -4438,6 +4550,38 @@
         }
       ],
       "transactions": [
+        {
+          "id": 28185096,
+          "teamId": 39254,
+          "gameweek": 17,
+          "playerInId": 533,
+          "playerOutId": 502,
+          "playerIn": "Mukiele",
+          "playerOut": "Robertson",
+          "playerInPhotoCode": 200834,
+          "playerOutPhotoCode": 122798,
+          "playerInDraftRank": 119,
+          "playerOutDraftRank": 478,
+          "playerInPoints": 60,
+          "playerOutPoints": 59,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27863507,
+          "teamId": 264049,
+          "gameweek": 17,
+          "playerInId": 194,
+          "playerOutId": 465,
+          "playerIn": "Thomas-Asante",
+          "playerOut": "Osula",
+          "playerInPhotoCode": 230730,
+          "playerOutPhotoCode": 538207,
+          "playerInDraftRank": 370,
+          "playerOutDraftRank": 96,
+          "playerInPoints": 47,
+          "playerOutPoints": 29,
+          "kind": "Waiver"
+        },
         {
           "id": 27601510,
           "teamId": 16602,
@@ -5847,7 +5991,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T02:36:59.900Z",
+      "updatedAt": "2026-12-25T13:53:31.011Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -6746,6 +6890,86 @@
         }
       ],
       "transactions": [
+        {
+          "id": 28306730,
+          "teamId": 313847,
+          "gameweek": 17,
+          "playerInId": 571,
+          "playerOutId": 82,
+          "playerIn": "Tzolakis",
+          "playerOut": "Kelleher",
+          "playerInPhotoCode": 473284,
+          "playerOutPhotoCode": 200720,
+          "playerInDraftRank": 573,
+          "playerOutDraftRank": 246,
+          "playerInPoints": 84,
+          "playerOutPoints": 63,
+          "kind": "Waiver"
+        },
+        {
+          "id": 28306727,
+          "teamId": 313847,
+          "gameweek": 17,
+          "playerInId": 52,
+          "playerOutId": 236,
+          "playerIn": "Alysson",
+          "playerOut": "Dewsbury-Hall",
+          "playerInPhotoCode": 653481,
+          "playerOutPhotoCode": 215413,
+          "playerInDraftRank": 352,
+          "playerOutDraftRank": 36,
+          "playerInPoints": 73,
+          "playerOutPoints": 73,
+          "kind": "Waiver"
+        },
+        {
+          "id": 28045465,
+          "teamId": 334163,
+          "gameweek": 17,
+          "playerInId": 399,
+          "playerOutId": 129,
+          "playerIn": "Cherki",
+          "playerOut": "Ayari",
+          "playerInPhotoCode": 466052,
+          "playerOutPhotoCode": 509416,
+          "playerInDraftRank": 17,
+          "playerOutDraftRank": 150,
+          "playerInPoints": 60,
+          "playerOutPoints": 57,
+          "kind": "Waiver"
+        },
+        {
+          "id": 28045463,
+          "teamId": 334163,
+          "gameweek": 17,
+          "playerInId": 87,
+          "playerOutId": 388,
+          "playerIn": "Ajer",
+          "playerOut": "Guéhi",
+          "playerInPhotoCode": 191866,
+          "playerOutPhotoCode": 209036,
+          "playerInDraftRank": 469,
+          "playerOutDraftRank": 57,
+          "playerInPoints": 68,
+          "playerOutPoints": 55,
+          "kind": "Waiver"
+        },
+        {
+          "id": 27663183,
+          "teamId": 38169,
+          "gameweek": 17,
+          "playerInId": 367,
+          "playerOutId": 78,
+          "playerIn": "Gakpo",
+          "playerOut": "Kroupi.Jr",
+          "playerInPhotoCode": 243298,
+          "playerOutPhotoCode": 560262,
+          "playerInDraftRank": 27,
+          "playerOutDraftRank": 22,
+          "playerInPoints": 58,
+          "playerOutPoints": 13,
+          "kind": "Waiver"
+        },
         {
           "id": 27095077,
           "teamId": 313847,
@@ -7995,7 +8219,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T02:36:59.900Z",
+      "updatedAt": "2026-12-25T13:53:31.011Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9732,7 +9956,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T02:36:59.900Z",
+      "updatedAt": "2026-12-25T13:53:31.011Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -10941,7 +11165,7 @@
     },
     "16": {
       "A": {
-        "updatedAt": "2026-12-25T02:36:59.900Z",
+        "updatedAt": "2026-12-25T13:53:31.011Z",
         "teams": [
           {
             "id": 17374,
@@ -10991,7 +11215,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-25T02:36:59.900Z",
+        "updatedAt": "2026-12-25T13:53:31.011Z",
         "teams": [
           {
             "id": 16602,
@@ -11041,7 +11265,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-25T02:36:59.900Z",
+        "updatedAt": "2026-12-25T13:53:31.011Z",
         "teams": [
           {
             "id": 313847,
@@ -11091,7 +11315,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-25T02:36:59.900Z",
+        "updatedAt": "2026-12-25T13:53:31.011Z",
         "teams": [
           {
             "id": 130177,
