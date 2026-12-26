@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-25T19:52:36.480Z",
+  "lastAttemptAt": "2026-12-26T02:22:21.639Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -3671,7 +3671,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T19:52:36.480Z",
+      "updatedAt": "2026-12-26T02:22:21.639Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -6007,7 +6007,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T19:52:36.480Z",
+      "updatedAt": "2026-12-26T02:22:21.639Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -8235,7 +8235,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-25T19:52:36.480Z",
+      "updatedAt": "2026-12-26T02:22:21.639Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -8963,6 +8963,22 @@
         }
       ],
       "transactions": [
+        {
+          "id": 28550738,
+          "teamId": 50027,
+          "gameweek": 17,
+          "playerInId": 534,
+          "playerOutId": 5,
+          "playerIn": "Hume",
+          "playerOut": "J.Timber",
+          "playerInPhotoCode": 487676,
+          "playerOutPhotoCode": 445122,
+          "playerInDraftRank": 455,
+          "playerOutDraftRank": 37,
+          "playerInPoints": 62,
+          "playerOutPoints": 25,
+          "kind": "Free agent"
+        },
         {
           "id": 27520870,
           "teamId": 50027,
@@ -9972,7 +9988,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-25T19:52:36.480Z",
+      "updatedAt": "2026-12-26T02:22:21.639Z",
       "source": "api",
       "stale": false,
       "gameweek": 16,
@@ -9980,6 +9996,7 @@
     }
   },
   "history": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -11181,7 +11198,7 @@
     },
     "16": {
       "A": {
-        "updatedAt": "2026-12-25T19:52:36.480Z",
+        "updatedAt": "2026-12-26T02:22:21.639Z",
         "teams": [
           {
             "id": 17374,
@@ -11231,7 +11248,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-25T19:52:36.480Z",
+        "updatedAt": "2026-12-26T02:22:21.639Z",
         "teams": [
           {
             "id": 16602,
@@ -11281,7 +11298,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-25T19:52:36.480Z",
+        "updatedAt": "2026-12-26T02:22:21.639Z",
         "teams": [
           {
             "id": 313847,
@@ -11331,7 +11348,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-25T19:52:36.480Z",
+        "updatedAt": "2026-12-26T02:22:21.639Z",
         "teams": [
           {
             "id": 130177,
