@@ -1,22 +1,203 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-31T02:46:35.220Z",
+  "lastAttemptAt": "2026-12-31T14:37:36.836Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
       "name": "PL Draft 26/27 - Liga A",
       "teams": [
         {
+          "id": 15016,
+          "leagueEntryId": 15024,
+          "name": "Pigui FC",
+          "manager": "Miguel Fernandes",
+          "initials": "MF",
+          "rank": 1,
+          "lastRank": 2,
+          "total": 847,
+          "eventPoints": 60,
+          "waiverPick": 5,
+          "squad": [
+            {
+              "id": 350,
+              "name": "A.Becker",
+              "photoCode": 116535,
+              "position": "GK",
+              "club": "LIV",
+              "slot": 1,
+              "bench": false,
+              "substitution": "in",
+              "points": 3
+            },
+            {
+              "id": 449,
+              "name": "Hall",
+              "photoCode": 487838,
+              "position": "DEF",
+              "club": "NEW",
+              "slot": 2,
+              "bench": false,
+              "points": 3
+            },
+            {
+              "id": 87,
+              "name": "Ajer",
+              "photoCode": 191866,
+              "position": "DEF",
+              "club": "BRE",
+              "slot": 3,
+              "bench": false,
+              "points": 2
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "photoCode": 460028,
+              "position": "DEF",
+              "club": "CHE",
+              "slot": 4,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 6
+            },
+            {
+              "id": 6,
+              "name": "Saliba",
+              "photoCode": 462424,
+              "position": "DEF",
+              "club": "ARS",
+              "slot": 5,
+              "bench": false,
+              "points": 2
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "photoCode": 201658,
+              "position": "MID",
+              "club": "BOU",
+              "slot": 6,
+              "bench": false,
+              "points": 1
+            },
+            {
+              "id": 53,
+              "name": "Manzambi",
+              "photoCode": 614071,
+              "position": "MID",
+              "club": "AVL",
+              "slot": 7,
+              "bench": false,
+              "yellowCards": 1,
+              "assists": 1,
+              "points": 4
+            },
+            {
+              "id": 429,
+              "name": "Rashford",
+              "photoCode": 176297,
+              "position": "MID",
+              "club": "MUN",
+              "slot": 8,
+              "bench": false,
+              "goals": 1,
+              "assists": 1,
+              "cleanSheets": 1,
+              "points": 14
+            },
+            {
+              "id": 165,
+              "name": "João Pedro",
+              "photoCode": 475168,
+              "position": "FWD",
+              "club": "CHE",
+              "slot": 9,
+              "bench": false,
+              "goals": 1,
+              "points": 5
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "photoCode": 502500,
+              "position": "FWD",
+              "club": "BRE",
+              "slot": 10,
+              "bench": false,
+              "goals": 1,
+              "assists": 2,
+              "points": 15
+            },
+            {
+              "id": 26,
+              "name": "Havertz",
+              "photoCode": 219847,
+              "position": "FWD",
+              "club": "ARS",
+              "slot": 11,
+              "bench": false,
+              "assists": 1,
+              "points": 5
+            },
+            {
+              "id": 661,
+              "name": "Balcombe",
+              "photoCode": 235448,
+              "position": "GK",
+              "club": "BRE",
+              "slot": 12,
+              "bench": true,
+              "substitution": "out",
+              "points": 0
+            },
+            {
+              "id": 9,
+              "name": "Hincapie",
+              "photoCode": 448104,
+              "position": "DEF",
+              "club": "ARS",
+              "slot": 13,
+              "bench": true,
+              "goals": 1,
+              "points": 8
+            },
+            {
+              "id": 127,
+              "name": "Gomez",
+              "photoCode": 514254,
+              "position": "MID",
+              "club": "BHA",
+              "slot": 14,
+              "bench": true,
+              "yellowCards": 1,
+              "points": 3
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "photoCode": 60307,
+              "position": "MID",
+              "club": "BHA",
+              "slot": 15,
+              "bench": true,
+              "assists": 1,
+              "points": 5
+            }
+          ],
+          "squadGameweek": 18,
+          "benchPoints": null
+        },
+        {
           "id": 16948,
           "leagueEntryId": 16958,
           "name": "Mike’s Cold One",
           "manager": "Miguel Silva",
           "initials": "MS",
-          "rank": 1,
+          "rank": 2,
           "lastRank": 4,
           "total": 844,
           "eventPoints": 71,
-          "waiverPick": 5,
+          "waiverPick": 4,
           "squad": [
             {
               "id": 82,
@@ -186,185 +367,6 @@
           "benchPoints": null
         },
         {
-          "id": 15016,
-          "leagueEntryId": 15024,
-          "name": "Pigui FC",
-          "manager": "Miguel Fernandes",
-          "initials": "MF",
-          "rank": 1,
-          "lastRank": 2,
-          "total": 844,
-          "eventPoints": 57,
-          "waiverPick": 4,
-          "squad": [
-            {
-              "id": 661,
-              "name": "Balcombe",
-              "photoCode": 235448,
-              "position": "GK",
-              "club": "BRE",
-              "slot": 1,
-              "bench": false,
-              "points": 0
-            },
-            {
-              "id": 449,
-              "name": "Hall",
-              "photoCode": 487838,
-              "position": "DEF",
-              "club": "NEW",
-              "slot": 2,
-              "bench": false,
-              "points": 3
-            },
-            {
-              "id": 87,
-              "name": "Ajer",
-              "photoCode": 191866,
-              "position": "DEF",
-              "club": "BRE",
-              "slot": 3,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 149,
-              "name": "Colwill",
-              "photoCode": 460028,
-              "position": "DEF",
-              "club": "CHE",
-              "slot": 4,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 6
-            },
-            {
-              "id": 6,
-              "name": "Saliba",
-              "photoCode": 462424,
-              "position": "DEF",
-              "club": "ARS",
-              "slot": 5,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 68,
-              "name": "Tavernier",
-              "photoCode": 201658,
-              "position": "MID",
-              "club": "BOU",
-              "slot": 6,
-              "bench": false,
-              "points": 1
-            },
-            {
-              "id": 53,
-              "name": "Manzambi",
-              "photoCode": 614071,
-              "position": "MID",
-              "club": "AVL",
-              "slot": 7,
-              "bench": false,
-              "yellowCards": 1,
-              "assists": 1,
-              "points": 4
-            },
-            {
-              "id": 429,
-              "name": "Rashford",
-              "photoCode": 176297,
-              "position": "MID",
-              "club": "MUN",
-              "slot": 8,
-              "bench": false,
-              "goals": 1,
-              "assists": 1,
-              "cleanSheets": 1,
-              "points": 14
-            },
-            {
-              "id": 26,
-              "name": "Havertz",
-              "photoCode": 219847,
-              "position": "FWD",
-              "club": "ARS",
-              "slot": 9,
-              "bench": false,
-              "assists": 1,
-              "points": 5
-            },
-            {
-              "id": 165,
-              "name": "João Pedro",
-              "photoCode": 475168,
-              "position": "FWD",
-              "club": "CHE",
-              "slot": 10,
-              "bench": false,
-              "goals": 1,
-              "points": 5
-            },
-            {
-              "id": 106,
-              "name": "Thiago",
-              "photoCode": 502500,
-              "position": "FWD",
-              "club": "BRE",
-              "slot": 11,
-              "bench": false,
-              "goals": 1,
-              "assists": 2,
-              "points": 15
-            },
-            {
-              "id": 350,
-              "name": "A.Becker",
-              "photoCode": 116535,
-              "position": "GK",
-              "club": "LIV",
-              "slot": 12,
-              "bench": true,
-              "points": 3
-            },
-            {
-              "id": 9,
-              "name": "Hincapie",
-              "photoCode": 448104,
-              "position": "DEF",
-              "club": "ARS",
-              "slot": 13,
-              "bench": true,
-              "goals": 1,
-              "points": 8
-            },
-            {
-              "id": 127,
-              "name": "Gomez",
-              "photoCode": 514254,
-              "position": "MID",
-              "club": "BHA",
-              "slot": 14,
-              "bench": true,
-              "yellowCards": 1,
-              "points": 3
-            },
-            {
-              "id": 124,
-              "name": "Groß",
-              "photoCode": 60307,
-              "position": "MID",
-              "club": "BHA",
-              "slot": 15,
-              "bench": true,
-              "assists": 1,
-              "points": 5
-            }
-          ],
-          "squadGameweek": 18,
-          "benchPoints": null
-        },
-        {
           "id": 17374,
           "leagueEntryId": 17384,
           "name": "Estripador de Cu’s",
@@ -397,25 +399,47 @@
               "points": 2
             },
             {
-              "id": 388,
-              "name": "Guéhi",
-              "photoCode": 209036,
-              "position": "DEF",
-              "club": "MCI",
-              "slot": 3,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 10
-            },
-            {
               "id": 88,
               "name": "Kayode",
               "photoCode": 607464,
               "position": "DEF",
               "club": "BRE",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "yellowCards": 1,
+              "points": 1
+            },
+            {
+              "id": 388,
+              "name": "Guéhi",
+              "photoCode": 209036,
+              "position": "DEF",
+              "club": "MCI",
+              "slot": 4,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 10
+            },
+            {
+              "id": 31,
+              "name": "Konsa",
+              "photoCode": 199798,
+              "position": "DEF",
+              "club": "ARS",
+              "slot": 5,
+              "bench": false,
+              "substitution": "in",
+              "points": 1
+            },
+            {
+              "id": 362,
+              "name": "Jacquet",
+              "photoCode": 606702,
+              "position": "DEF",
+              "club": "LIV",
+              "slot": 6,
+              "bench": false,
+              "substitution": "in",
               "points": 1
             },
             {
@@ -424,42 +448,11 @@
               "photoCode": 141746,
               "position": "MID",
               "club": "MUN",
-              "slot": 5,
+              "slot": 7,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
-              "points": 10
-            },
-            {
-              "id": 78,
-              "name": "Kroupi.Jr",
-              "photoCode": 560262,
-              "position": "MID",
-              "club": "BOU",
-              "slot": 6,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 3
-            },
-            {
-              "id": 367,
-              "name": "Gakpo",
-              "photoCode": 243298,
-              "position": "MID",
-              "club": "LIV",
-              "slot": 7,
-              "bench": false,
-              "points": 0
-            },
-            {
-              "id": 15,
-              "name": "Ødegaard",
-              "photoCode": 184029,
-              "position": "MID",
-              "club": "ARS",
-              "slot": 8,
-              "bench": false,
-              "points": 4
+              "points": 8
             },
             {
               "id": 366,
@@ -467,11 +460,32 @@
               "photoCode": 494595,
               "position": "MID",
               "club": "LIV",
-              "slot": 9,
+              "slot": 8,
               "bench": false,
               "goals": 1,
               "assists": 2,
               "points": 16
+            },
+            {
+              "id": 78,
+              "name": "Kroupi.Jr",
+              "photoCode": 560262,
+              "position": "MID",
+              "club": "BOU",
+              "slot": 9,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 3
+            },
+            {
+              "id": 15,
+              "name": "Ødegaard",
+              "photoCode": 184029,
+              "position": "MID",
+              "club": "ARS",
+              "slot": 10,
+              "bench": false,
+              "points": 4
             },
             {
               "id": 649,
@@ -479,19 +493,9 @@
               "photoCode": 613221,
               "position": "FWD",
               "club": "NEW",
-              "slot": 10,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 136,
-              "name": "Welbeck",
-              "photoCode": 50175,
-              "position": "FWD",
-              "club": "CHE",
               "slot": 11,
               "bench": false,
-              "points": 0
+              "points": 2
             },
             {
               "id": 385,
@@ -505,24 +509,26 @@
               "points": 6
             },
             {
-              "id": 31,
-              "name": "Konsa",
-              "photoCode": 199798,
-              "position": "DEF",
-              "club": "ARS",
+              "id": 367,
+              "name": "Gakpo",
+              "photoCode": 243298,
+              "position": "MID",
+              "club": "LIV",
               "slot": 13,
               "bench": true,
-              "points": 1
+              "substitution": "out",
+              "points": 0
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "photoCode": 606702,
-              "position": "DEF",
-              "club": "LIV",
+              "id": 136,
+              "name": "Welbeck",
+              "photoCode": 50175,
+              "position": "FWD",
+              "club": "CHE",
               "slot": 14,
               "bench": true,
-              "points": 1
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 380,
@@ -546,40 +552,20 @@
           "initials": "DC",
           "rank": 4,
           "lastRank": 3,
-          "total": 825,
-          "eventPoints": 46,
+          "total": 829,
+          "eventPoints": 50,
           "waiverPick": 2,
           "squad": [
             {
-              "id": 384,
-              "name": "Donnarumma",
-              "photoCode": 204936,
+              "id": 109,
+              "name": "Verbruggen",
+              "photoCode": 489639,
               "position": "GK",
-              "club": "MCI",
+              "club": "BHA",
               "slot": 1,
               "bench": false,
-              "points": 0
-            },
-            {
-              "id": 330,
-              "name": "Bogle",
-              "photoCode": 226182,
-              "position": "DEF",
-              "club": "LEE",
-              "slot": 2,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 6
-            },
-            {
-              "id": 114,
-              "name": "Boscagli",
-              "photoCode": 204120,
-              "position": "DEF",
-              "club": "BHA",
-              "slot": 3,
-              "bench": false,
-              "points": 0
+              "substitution": "in",
+              "points": 2
             },
             {
               "id": 113,
@@ -587,7 +573,7 @@
               "photoCode": 231416,
               "position": "DEF",
               "club": "BHA",
-              "slot": 4,
+              "slot": 2,
               "bench": false,
               "yellowCards": 1,
               "points": 3
@@ -598,21 +584,32 @@
               "photoCode": 463981,
               "position": "DEF",
               "club": "BOU",
-              "slot": 5,
+              "slot": 3,
               "bench": false,
               "yellowCards": 1,
               "points": 0
             },
             {
-              "id": 368,
-              "name": "Szoboszlai",
-              "photoCode": 424876,
+              "id": 330,
+              "name": "Bogle",
+              "photoCode": 226182,
+              "position": "DEF",
+              "club": "LEE",
+              "slot": 4,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 6
+            },
+            {
+              "id": 628,
+              "name": "Barcola",
+              "photoCode": 482616,
               "position": "MID",
               "club": "LIV",
-              "slot": 6,
+              "slot": 5,
               "bench": false,
-              "assists": 2,
-              "points": 11
+              "substitution": "in",
+              "points": 2
             },
             {
               "id": 154,
@@ -620,7 +617,7 @@
               "photoCode": 244851,
               "position": "MID",
               "club": "CHE",
-              "slot": 7,
+              "slot": 6,
               "bench": false,
               "cleanSheets": 1,
               "points": 3
@@ -631,10 +628,21 @@
               "photoCode": 437730,
               "position": "MID",
               "club": "MCI",
-              "slot": 8,
+              "slot": 7,
               "bench": false,
               "cleanSheets": 1,
               "points": 3
+            },
+            {
+              "id": 368,
+              "name": "Szoboszlai",
+              "photoCode": 424876,
+              "position": "MID",
+              "club": "LIV",
+              "slot": 8,
+              "bench": false,
+              "assists": 2,
+              "points": 11
             },
             {
               "id": 554,
@@ -648,46 +656,48 @@
               "points": 10
             },
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "photoCode": 517052,
+              "position": "FWD",
+              "club": "AVL",
+              "slot": 10,
+              "bench": false,
+              "points": 2
+            },
+            {
               "id": 138,
               "name": "Kostoulas",
               "photoCode": 647850,
               "position": "FWD",
               "club": "BHA",
-              "slot": 10,
+              "slot": 11,
               "bench": false,
               "yellowCards": 1,
               "goals": 1,
               "points": 8
             },
             {
-              "id": 166,
-              "name": "N.Jackson",
-              "photoCode": 517052,
-              "position": "FWD",
-              "club": "AVL",
-              "slot": 11,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 109,
-              "name": "Verbruggen",
-              "photoCode": 489639,
+              "id": 384,
+              "name": "Donnarumma",
+              "photoCode": 204936,
               "position": "GK",
-              "club": "BHA",
+              "club": "MCI",
               "slot": 12,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
-              "id": 628,
-              "name": "Barcola",
-              "photoCode": 482616,
-              "position": "MID",
-              "club": "LIV",
+              "id": 114,
+              "name": "Boscagli",
+              "photoCode": 204120,
+              "position": "DEF",
+              "club": "BHA",
               "slot": 13,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 249,
@@ -721,8 +731,8 @@
           "initials": "GM",
           "rank": 5,
           "lastRank": 5,
-          "total": 800,
-          "eventPoints": 34,
+          "total": 801,
+          "eventPoints": 35,
           "waiverPick": 1,
           "squad": [
             {
@@ -736,15 +746,16 @@
               "points": 3
             },
             {
-              "id": 334,
-              "name": "Muharemović",
-              "photoCode": 522047,
+              "id": 499,
+              "name": "Pedro Porro",
+              "photoCode": 441164,
               "position": "DEF",
-              "club": "LEE",
+              "club": "TOT",
               "slot": 2,
               "bench": false,
-              "cleanSheets": 1,
-              "points": 6
+              "substitution": "in",
+              "yellowCards": 1,
+              "points": 1
             },
             {
               "id": 5,
@@ -758,26 +769,15 @@
               "points": 1
             },
             {
-              "id": 391,
-              "name": "Gvardiol",
-              "photoCode": 477424,
+              "id": 334,
+              "name": "Muharemović",
+              "photoCode": 522047,
               "position": "DEF",
-              "club": "MCI",
+              "club": "LEE",
               "slot": 4,
               "bench": false,
-              "points": 0
-            },
-            {
-              "id": 400,
-              "name": "Doku",
-              "photoCode": 248875,
-              "position": "MID",
-              "club": "MCI",
-              "slot": 5,
-              "bench": false,
-              "yellowCards": 1,
               "cleanSheets": 1,
-              "points": 2
+              "points": 6
             },
             {
               "id": 480,
@@ -785,7 +785,7 @@
               "photoCode": 222531,
               "position": "MID",
               "club": "NFO",
-              "slot": 6,
+              "slot": 5,
               "bench": false,
               "goals": 1,
               "points": 9
@@ -796,8 +796,20 @@
               "photoCode": 204480,
               "position": "MID",
               "club": "ARS",
+              "slot": 6,
+              "bench": false,
+              "points": 2
+            },
+            {
+              "id": 400,
+              "name": "Doku",
+              "photoCode": 248875,
+              "position": "MID",
+              "club": "MCI",
               "slot": 7,
               "bench": false,
+              "yellowCards": 1,
+              "cleanSheets": 1,
               "points": 2
             },
             {
@@ -811,23 +823,12 @@
               "points": 1
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "photoCode": 444102,
-              "position": "FWD",
-              "club": "BOU",
-              "slot": 9,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 2
-            },
-            {
               "id": 379,
               "name": "Isak",
               "photoCode": 219168,
               "position": "FWD",
               "club": "LIV",
-              "slot": 10,
+              "slot": 9,
               "bench": false,
               "points": 2
             },
@@ -837,11 +838,22 @@
               "photoCode": 177815,
               "position": "FWD",
               "club": "LEE",
-              "slot": 11,
+              "slot": 10,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
               "points": 6
+            },
+            {
+              "id": 79,
+              "name": "Evanilson",
+              "photoCode": 444102,
+              "position": "FWD",
+              "club": "BOU",
+              "slot": 11,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 2
             },
             {
               "id": 226,
@@ -855,15 +867,15 @@
               "points": 6
             },
             {
-              "id": 499,
-              "name": "Pedro Porro",
-              "photoCode": 441164,
+              "id": 391,
+              "name": "Gvardiol",
+              "photoCode": 477424,
               "position": "DEF",
-              "club": "TOT",
+              "club": "MCI",
               "slot": 13,
               "bench": true,
-              "yellowCards": 1,
-              "points": 1
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 472,
@@ -3592,7 +3604,7 @@
           "playerInDraftRank": 172,
           "playerOutDraftRank": 276,
           "playerInPoints": 37,
-          "playerOutPoints": 38,
+          "playerOutPoints": 40,
           "kind": "Waiver"
         },
         {
@@ -3852,7 +3864,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-31T02:46:35.220Z",
+      "updatedAt": "2026-12-31T14:37:36.836Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -3870,8 +3882,8 @@
           "initials": "MP",
           "rank": 1,
           "lastRank": 1,
-          "total": 907,
-          "eventPoints": 50,
+          "total": 915,
+          "eventPoints": 58,
           "waiverPick": 5,
           "squad": [
             {
@@ -3885,14 +3897,16 @@
               "points": 2
             },
             {
-              "id": 391,
-              "name": "Gvardiol",
-              "photoCode": 477424,
+              "id": 230,
+              "name": "Branthwaite",
+              "photoCode": 480455,
               "position": "DEF",
-              "club": "MCI",
+              "club": "EVE",
               "slot": 2,
               "bench": false,
-              "points": 0
+              "substitution": "in",
+              "cleanSheets": 1,
+              "points": 6
             },
             {
               "id": 534,
@@ -3905,14 +3919,38 @@
               "points": 1
             },
             {
-              "id": 8,
-              "name": "Calafiori",
-              "photoCode": 466075,
+              "id": 112,
+              "name": "Van Hecke",
+              "photoCode": 469142,
               "position": "DEF",
-              "club": "ARS",
+              "club": "TOT",
               "slot": 4,
               "bench": false,
-              "points": 0
+              "substitution": "in",
+              "points": 2
+            },
+            {
+              "id": 13,
+              "name": "Rice",
+              "photoCode": 204480,
+              "position": "MID",
+              "club": "ARS",
+              "slot": 5,
+              "bench": false,
+              "points": 2
+            },
+            {
+              "id": 40,
+              "name": "Rogers",
+              "photoCode": 244850,
+              "position": "MID",
+              "club": "CHE",
+              "slot": 6,
+              "bench": false,
+              "goals": 1,
+              "assists": 2,
+              "cleanSheets": 1,
+              "points": 16
             },
             {
               "id": 86,
@@ -3920,7 +3958,7 @@
               "photoCode": 249231,
               "position": "MID",
               "club": "BRE",
-              "slot": 5,
+              "slot": 7,
               "bench": false,
               "points": 2
             },
@@ -3930,7 +3968,7 @@
               "photoCode": 60307,
               "position": "MID",
               "club": "BHA",
-              "slot": 6,
+              "slot": 8,
               "bench": false,
               "assists": 1,
               "points": 5
@@ -3941,32 +3979,20 @@
               "photoCode": 201666,
               "position": "MID",
               "club": "NEW",
-              "slot": 7,
+              "slot": 9,
               "bench": false,
               "goals": 2,
               "points": 15
             },
             {
-              "id": 40,
-              "name": "Rogers",
-              "photoCode": 244850,
-              "position": "MID",
-              "club": "CHE",
-              "slot": 8,
+              "id": 411,
+              "name": "Haaland",
+              "photoCode": 223094,
+              "position": "FWD",
+              "club": "MCI",
+              "slot": 10,
               "bench": false,
-              "goals": 1,
-              "assists": 2,
               "cleanSheets": 1,
-              "points": 16
-            },
-            {
-              "id": 13,
-              "name": "Rice",
-              "photoCode": 204480,
-              "position": "MID",
-              "club": "ARS",
-              "slot": 9,
-              "bench": false,
               "points": 2
             },
             {
@@ -3975,21 +4001,10 @@
               "photoCode": 219847,
               "position": "FWD",
               "club": "ARS",
-              "slot": 10,
+              "slot": 11,
               "bench": false,
               "assists": 1,
               "points": 5
-            },
-            {
-              "id": 411,
-              "name": "Haaland",
-              "photoCode": 223094,
-              "position": "FWD",
-              "club": "MCI",
-              "slot": 11,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 2
             },
             {
               "id": 529,
@@ -4002,25 +4017,26 @@
               "points": 6
             },
             {
-              "id": 230,
-              "name": "Branthwaite",
-              "photoCode": 480455,
+              "id": 8,
+              "name": "Calafiori",
+              "photoCode": 466075,
               "position": "DEF",
-              "club": "EVE",
+              "club": "ARS",
               "slot": 13,
               "bench": true,
-              "cleanSheets": 1,
-              "points": 6
+              "substitution": "out",
+              "points": 0
             },
             {
-              "id": 112,
-              "name": "Van Hecke",
-              "photoCode": 469142,
+              "id": 391,
+              "name": "Gvardiol",
+              "photoCode": 477424,
               "position": "DEF",
-              "club": "TOT",
+              "club": "MCI",
               "slot": 14,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 295,
@@ -4042,7 +4058,7 @@
           "name": "Bolinho FC",
           "manager": "Ivo Batista",
           "initials": "IB",
-          "rank": 1,
+          "rank": 2,
           "lastRank": 2,
           "total": 907,
           "eventPoints": 74,
@@ -4226,8 +4242,8 @@
           "initials": "TF",
           "rank": 3,
           "lastRank": 3,
-          "total": 821,
-          "eventPoints": 29,
+          "total": 822,
+          "eventPoints": 30,
           "waiverPick": 3,
           "squad": [
             {
@@ -4241,22 +4257,12 @@
               "points": 0
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "photoCode": 606702,
-              "position": "DEF",
-              "club": "LIV",
-              "slot": 2,
-              "bench": false,
-              "points": 1
-            },
-            {
               "id": 449,
               "name": "Hall",
               "photoCode": 487838,
               "position": "DEF",
               "club": "NEW",
-              "slot": 3,
+              "slot": 2,
               "bench": false,
               "points": 3
             },
@@ -4266,19 +4272,19 @@
               "photoCode": 462424,
               "position": "DEF",
               "club": "ARS",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "points": 2
             },
             {
-              "id": 452,
-              "name": "Bruno G.",
-              "photoCode": 208706,
-              "position": "MID",
-              "club": "ARS",
-              "slot": 5,
+              "id": 362,
+              "name": "Jacquet",
+              "photoCode": 606702,
+              "position": "DEF",
+              "club": "LIV",
+              "slot": 4,
               "bench": false,
-              "points": 4
+              "points": 1
             },
             {
               "id": 426,
@@ -4286,11 +4292,11 @@
               "photoCode": 141746,
               "position": "MID",
               "club": "MUN",
-              "slot": 6,
+              "slot": 5,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
-              "points": 10
+              "points": 8
             },
             {
               "id": 15,
@@ -4298,19 +4304,31 @@
               "photoCode": 184029,
               "position": "MID",
               "club": "ARS",
-              "slot": 7,
+              "slot": 6,
               "bench": false,
               "points": 4
             },
             {
-              "id": 367,
-              "name": "Gakpo",
-              "photoCode": 243298,
+              "id": 78,
+              "name": "Kroupi.Jr",
+              "photoCode": 560262,
               "position": "MID",
-              "club": "LIV",
+              "club": "BOU",
+              "slot": 7,
+              "bench": false,
+              "substitution": "in",
+              "cleanSheets": 1,
+              "points": 3
+            },
+            {
+              "id": 452,
+              "name": "Bruno G.",
+              "photoCode": 208706,
+              "position": "MID",
+              "club": "ARS",
               "slot": 8,
               "bench": false,
-              "points": 0
+              "points": 4
             },
             {
               "id": 379,
@@ -4354,15 +4372,15 @@
               "points": 6
             },
             {
-              "id": 78,
-              "name": "Kroupi.Jr",
-              "photoCode": 560262,
+              "id": 367,
+              "name": "Gakpo",
+              "photoCode": 243298,
               "position": "MID",
-              "club": "BOU",
+              "club": "LIV",
               "slot": 13,
               "bench": true,
-              "cleanSheets": 1,
-              "points": 3
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 356,
@@ -4397,8 +4415,8 @@
           "initials": "JC",
           "rank": 4,
           "lastRank": 4,
-          "total": 776,
-          "eventPoints": 49,
+          "total": 778,
+          "eventPoints": 51,
           "waiverPick": 2,
           "squad": [
             {
@@ -4423,23 +4441,12 @@
               "points": 10
             },
             {
-              "id": 580,
-              "name": "Araujo",
-              "photoCode": 445087,
-              "position": "DEF",
-              "club": "LIV",
-              "slot": 3,
-              "bench": false,
-              "yellowCards": 1,
-              "points": 2
-            },
-            {
               "id": 555,
               "name": "Silva",
               "photoCode": 483067,
               "position": "DEF",
               "club": "BOU",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "cleanSheets": 1,
               "points": 9
@@ -4450,11 +4457,22 @@
               "photoCode": 220627,
               "position": "DEF",
               "club": "LEE",
-              "slot": 5,
+              "slot": 4,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
               "points": 12
+            },
+            {
+              "id": 580,
+              "name": "Araujo",
+              "photoCode": 445087,
+              "position": "DEF",
+              "club": "LIV",
+              "slot": 5,
+              "bench": false,
+              "yellowCards": 1,
+              "points": 2
             },
             {
               "id": 88,
@@ -4478,14 +4496,14 @@
               "points": 1
             },
             {
-              "id": 12,
-              "name": "Saka",
-              "photoCode": 223340,
+              "id": 628,
+              "name": "Barcola",
+              "photoCode": 482616,
               "position": "MID",
-              "club": "ARS",
+              "club": "LIV",
               "slot": 8,
               "bench": false,
-              "points": 0
+              "points": 2
             },
             {
               "id": 53,
@@ -4500,13 +4518,14 @@
               "points": 4
             },
             {
-              "id": 628,
-              "name": "Barcola",
-              "photoCode": 482616,
-              "position": "MID",
-              "club": "LIV",
+              "id": 649,
+              "name": "Fernandez-Pardo",
+              "photoCode": 613221,
+              "position": "FWD",
+              "club": "NEW",
               "slot": 10,
               "bench": false,
+              "substitution": "in",
               "points": 2
             },
             {
@@ -4532,14 +4551,15 @@
               "points": 1
             },
             {
-              "id": 649,
-              "name": "Fernandez-Pardo",
-              "photoCode": 613221,
-              "position": "FWD",
-              "club": "NEW",
+              "id": 12,
+              "name": "Saka",
+              "photoCode": 223340,
+              "position": "MID",
+              "club": "ARS",
               "slot": 13,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 236,
@@ -4574,8 +4594,8 @@
           "initials": "RM",
           "rank": 5,
           "lastRank": 5,
-          "total": 746,
-          "eventPoints": 36,
+          "total": 761,
+          "eventPoints": 51,
           "waiverPick": 1,
           "squad": [
             {
@@ -4589,32 +4609,12 @@
               "points": 3
             },
             {
-              "id": 504,
-              "name": "Vuskovic",
-              "photoCode": 610799,
-              "position": "DEF",
-              "club": "BHA",
-              "slot": 2,
-              "bench": false,
-              "points": 4
-            },
-            {
-              "id": 114,
-              "name": "Boscagli",
-              "photoCode": 204120,
-              "position": "DEF",
-              "club": "BHA",
-              "slot": 3,
-              "bench": false,
-              "points": 0
-            },
-            {
               "id": 87,
               "name": "Ajer",
               "photoCode": 191866,
               "position": "DEF",
               "club": "BRE",
-              "slot": 4,
+              "slot": 2,
               "bench": false,
               "points": 2
             },
@@ -4624,9 +4624,19 @@
               "photoCode": 200834,
               "position": "DEF",
               "club": "SUN",
-              "slot": 5,
+              "slot": 3,
               "bench": false,
               "points": 1
+            },
+            {
+              "id": 504,
+              "name": "Vuskovic",
+              "photoCode": 610799,
+              "position": "DEF",
+              "club": "BHA",
+              "slot": 4,
+              "bench": false,
+              "points": 4
             },
             {
               "id": 156,
@@ -4634,7 +4644,7 @@
               "photoCode": 247632,
               "position": "MID",
               "club": "CHE",
-              "slot": 6,
+              "slot": 5,
               "bench": false,
               "cleanSheets": 1,
               "points": 3
@@ -4645,10 +4655,21 @@
               "photoCode": 514254,
               "position": "MID",
               "club": "BHA",
-              "slot": 7,
+              "slot": 6,
               "bench": false,
               "yellowCards": 1,
               "points": 3
+            },
+            {
+              "id": 183,
+              "name": "Rudoni",
+              "photoCode": 480457,
+              "position": "MID",
+              "club": "COV",
+              "slot": 7,
+              "bench": false,
+              "goals": 1,
+              "points": 9
             },
             {
               "id": 68,
@@ -4661,27 +4682,17 @@
               "points": 1
             },
             {
-              "id": 183,
-              "name": "Rudoni",
-              "photoCode": 480457,
-              "position": "MID",
-              "club": "COV",
+              "id": 106,
+              "name": "Thiago",
+              "photoCode": 502500,
+              "position": "FWD",
+              "club": "BRE",
               "slot": 9,
               "bench": false,
+              "substitution": "in",
               "goals": 1,
-              "points": 9
-            },
-            {
-              "id": 138,
-              "name": "Kostoulas",
-              "photoCode": 647850,
-              "position": "FWD",
-              "club": "BHA",
-              "slot": 10,
-              "bench": false,
-              "yellowCards": 1,
-              "goals": 1,
-              "points": 8
+              "assists": 2,
+              "points": 15
             },
             {
               "id": 79,
@@ -4689,10 +4700,22 @@
               "photoCode": 444102,
               "position": "FWD",
               "club": "BOU",
-              "slot": 11,
+              "slot": 10,
               "bench": false,
               "cleanSheets": 1,
               "points": 2
+            },
+            {
+              "id": 138,
+              "name": "Kostoulas",
+              "photoCode": 647850,
+              "position": "FWD",
+              "club": "BHA",
+              "slot": 11,
+              "bench": false,
+              "yellowCards": 1,
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 226,
@@ -4706,16 +4729,15 @@
               "points": 6
             },
             {
-              "id": 106,
-              "name": "Thiago",
-              "photoCode": 502500,
-              "position": "FWD",
-              "club": "BRE",
+              "id": 114,
+              "name": "Boscagli",
+              "photoCode": 204120,
+              "position": "DEF",
+              "club": "BHA",
               "slot": 13,
               "bench": true,
-              "goals": 1,
-              "assists": 2,
-              "points": 15
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 286,
@@ -5861,7 +5883,7 @@
           "playerInDraftRank": 233,
           "playerOutDraftRank": 276,
           "playerInPoints": 66,
-          "playerOutPoints": 38,
+          "playerOutPoints": 40,
           "kind": "Waiver"
         },
         {
@@ -5908,7 +5930,7 @@
           "playerOutPhotoCode": 445087,
           "playerInDraftRank": 276,
           "playerOutDraftRank": 233,
-          "playerInPoints": 38,
+          "playerInPoints": 40,
           "playerOutPoints": 66,
           "kind": "Free agent"
         },
@@ -6265,7 +6287,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-31T02:46:35.220Z",
+      "updatedAt": "2026-12-31T14:37:36.836Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -6288,26 +6310,15 @@
           "waiverPick": 5,
           "squad": [
             {
-              "id": 384,
-              "name": "Donnarumma",
-              "photoCode": 204936,
+              "id": 571,
+              "name": "Tzolakis",
+              "photoCode": 473284,
               "position": "GK",
-              "club": "MCI",
+              "club": "HUL",
               "slot": 1,
               "bench": false,
+              "substitution": "in",
               "points": 0
-            },
-            {
-              "id": 332,
-              "name": "Justin",
-              "photoCode": 220627,
-              "position": "DEF",
-              "club": "LEE",
-              "slot": 2,
-              "bench": false,
-              "goals": 1,
-              "cleanSheets": 1,
-              "points": 12
             },
             {
               "id": 362,
@@ -6315,7 +6326,7 @@
               "photoCode": 606702,
               "position": "DEF",
               "club": "LIV",
-              "slot": 3,
+              "slot": 2,
               "bench": false,
               "points": 1
             },
@@ -6325,21 +6336,32 @@
               "photoCode": 226182,
               "position": "DEF",
               "club": "LEE",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "cleanSheets": 1,
               "points": 6
             },
             {
-              "id": 127,
-              "name": "Gomez",
-              "photoCode": 514254,
+              "id": 332,
+              "name": "Justin",
+              "photoCode": 220627,
+              "position": "DEF",
+              "club": "LEE",
+              "slot": 4,
+              "bench": false,
+              "goals": 1,
+              "cleanSheets": 1,
+              "points": 12
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "photoCode": 201658,
               "position": "MID",
-              "club": "BHA",
+              "club": "BOU",
               "slot": 5,
               "bench": false,
-              "yellowCards": 1,
-              "points": 3
+              "points": 1
             },
             {
               "id": 40,
@@ -6355,37 +6377,26 @@
               "points": 16
             },
             {
-              "id": 68,
-              "name": "Tavernier",
-              "photoCode": 201658,
-              "position": "MID",
-              "club": "BOU",
-              "slot": 7,
-              "bench": false,
-              "points": 1
-            },
-            {
               "id": 124,
               "name": "Groß",
               "photoCode": 60307,
               "position": "MID",
               "club": "BHA",
-              "slot": 8,
+              "slot": 7,
               "bench": false,
               "assists": 1,
               "points": 5
             },
             {
-              "id": 106,
-              "name": "Thiago",
-              "photoCode": 502500,
-              "position": "FWD",
-              "club": "BRE",
-              "slot": 9,
+              "id": 127,
+              "name": "Gomez",
+              "photoCode": 514254,
+              "position": "MID",
+              "club": "BHA",
+              "slot": 8,
               "bench": false,
-              "goals": 1,
-              "assists": 2,
-              "points": 15
+              "yellowCards": 1,
+              "points": 3
             },
             {
               "id": 411,
@@ -6393,10 +6404,22 @@
               "photoCode": 223094,
               "position": "FWD",
               "club": "MCI",
-              "slot": 10,
+              "slot": 9,
               "bench": false,
               "cleanSheets": 1,
               "points": 2
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "photoCode": 502500,
+              "position": "FWD",
+              "club": "BRE",
+              "slot": 10,
+              "bench": false,
+              "goals": 1,
+              "assists": 2,
+              "points": 15
             },
             {
               "id": 79,
@@ -6410,13 +6433,14 @@
               "points": 2
             },
             {
-              "id": 571,
-              "name": "Tzolakis",
-              "photoCode": 473284,
+              "id": 384,
+              "name": "Donnarumma",
+              "photoCode": 204936,
               "position": "GK",
-              "club": "HUL",
+              "club": "MCI",
               "slot": 12,
               "bench": true,
+              "substitution": "out",
               "points": 0
             },
             {
@@ -6477,36 +6501,37 @@
               "points": 3
             },
             {
+              "id": 449,
+              "name": "Hall",
+              "photoCode": 487838,
+              "position": "DEF",
+              "club": "NEW",
+              "slot": 2,
+              "bench": false,
+              "points": 3
+            },
+            {
               "id": 599,
               "name": "Elvedi",
               "photoCode": 173774,
               "position": "DEF",
               "club": "LEE",
-              "slot": 2,
+              "slot": 3,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
               "points": 14
             },
             {
-              "id": 449,
-              "name": "Hall",
-              "photoCode": 487838,
+              "id": 503,
+              "name": "Van de Ven",
+              "photoCode": 491279,
               "position": "DEF",
-              "club": "NEW",
-              "slot": 3,
-              "bench": false,
-              "points": 3
-            },
-            {
-              "id": 391,
-              "name": "Gvardiol",
-              "photoCode": 477424,
-              "position": "DEF",
-              "club": "MCI",
+              "club": "TOT",
               "slot": 4,
               "bench": false,
-              "points": 0
+              "substitution": "in",
+              "points": 2
             },
             {
               "id": 426,
@@ -6518,7 +6543,18 @@
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
-              "points": 10
+              "points": 8
+            },
+            {
+              "id": 368,
+              "name": "Szoboszlai",
+              "photoCode": 424876,
+              "position": "MID",
+              "club": "LIV",
+              "slot": 6,
+              "bench": false,
+              "assists": 2,
+              "points": 11
             },
             {
               "id": 366,
@@ -6526,7 +6562,7 @@
               "photoCode": 494595,
               "position": "MID",
               "club": "LIV",
-              "slot": 6,
+              "slot": 7,
               "bench": false,
               "goals": 1,
               "assists": 2,
@@ -6538,31 +6574,10 @@
               "photoCode": 201666,
               "position": "MID",
               "club": "NEW",
-              "slot": 7,
+              "slot": 8,
               "bench": false,
               "goals": 2,
               "points": 15
-            },
-            {
-              "id": 368,
-              "name": "Szoboszlai",
-              "photoCode": 424876,
-              "position": "MID",
-              "club": "LIV",
-              "slot": 8,
-              "bench": false,
-              "assists": 2,
-              "points": 11
-            },
-            {
-              "id": 249,
-              "name": "Barry",
-              "photoCode": 586309,
-              "position": "FWD",
-              "club": "EVE",
-              "slot": 9,
-              "bench": false,
-              "points": 1
             },
             {
               "id": 379,
@@ -6570,7 +6585,7 @@
               "photoCode": 219168,
               "position": "FWD",
               "club": "LIV",
-              "slot": 10,
+              "slot": 9,
               "bench": false,
               "points": 2
             },
@@ -6580,10 +6595,20 @@
               "photoCode": 219847,
               "position": "FWD",
               "club": "ARS",
-              "slot": 11,
+              "slot": 10,
               "bench": false,
               "assists": 1,
               "points": 5
+            },
+            {
+              "id": 249,
+              "name": "Barry",
+              "photoCode": 586309,
+              "position": "FWD",
+              "club": "EVE",
+              "slot": 11,
+              "bench": false,
+              "points": 1
             },
             {
               "id": 597,
@@ -6606,14 +6631,15 @@
               "points": 1
             },
             {
-              "id": 503,
-              "name": "Van de Ven",
-              "photoCode": 491279,
+              "id": 391,
+              "name": "Gvardiol",
+              "photoCode": 477424,
               "position": "DEF",
-              "club": "TOT",
+              "club": "MCI",
               "slot": 14,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 502,
@@ -6637,8 +6663,8 @@
           "initials": "JF",
           "rank": 3,
           "lastRank": 3,
-          "total": 820,
-          "eventPoints": 30,
+          "total": 822,
+          "eventPoints": 32,
           "waiverPick": 3,
           "squad": [
             {
@@ -6672,15 +6698,14 @@
               "points": 4
             },
             {
-              "id": 555,
-              "name": "Silva",
-              "photoCode": 483067,
+              "id": 87,
+              "name": "Ajer",
+              "photoCode": 191866,
               "position": "DEF",
-              "club": "BOU",
+              "club": "BRE",
               "slot": 4,
               "bench": false,
-              "cleanSheets": 1,
-              "points": 9
+              "points": 2
             },
             {
               "id": 60,
@@ -6694,24 +6719,15 @@
               "points": 0
             },
             {
-              "id": 87,
-              "name": "Ajer",
-              "photoCode": 191866,
+              "id": 555,
+              "name": "Silva",
+              "photoCode": 483067,
               "position": "DEF",
-              "club": "BRE",
+              "club": "BOU",
               "slot": 6,
               "bench": false,
-              "points": 2
-            },
-            {
-              "id": 428,
-              "name": "Cunha",
-              "photoCode": 430871,
-              "position": "MID",
-              "club": "MUN",
-              "slot": 7,
-              "bench": false,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 9
             },
             {
               "id": 15,
@@ -6719,9 +6735,20 @@
               "photoCode": 184029,
               "position": "MID",
               "club": "ARS",
-              "slot": 8,
+              "slot": 7,
               "bench": false,
               "points": 4
+            },
+            {
+              "id": 399,
+              "name": "Cherki",
+              "photoCode": 466052,
+              "position": "MID",
+              "club": "MCI",
+              "slot": 8,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 3
             },
             {
               "id": 86,
@@ -6734,15 +6761,15 @@
               "points": 2
             },
             {
-              "id": 399,
-              "name": "Cherki",
-              "photoCode": 466052,
-              "position": "MID",
-              "club": "MCI",
+              "id": 271,
+              "name": "Muniz",
+              "photoCode": 244042,
+              "position": "FWD",
+              "club": "FUL",
               "slot": 10,
               "bench": false,
-              "cleanSheets": 1,
-              "points": 3
+              "substitution": "in",
+              "points": 2
             },
             {
               "id": 166,
@@ -6765,14 +6792,15 @@
               "points": 3
             },
             {
-              "id": 271,
-              "name": "Muniz",
-              "photoCode": 244042,
-              "position": "FWD",
-              "club": "FUL",
+              "id": 428,
+              "name": "Cunha",
+              "photoCode": 430871,
+              "position": "MID",
+              "club": "MUN",
               "slot": 13,
               "bench": true,
-              "points": 2
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 553,
@@ -6806,8 +6834,8 @@
           "initials": "MV",
           "rank": 4,
           "lastRank": 4,
-          "total": 764,
-          "eventPoints": 41,
+          "total": 769,
+          "eventPoints": 46,
           "waiverPick": 2,
           "squad": [
             {
@@ -6832,23 +6860,12 @@
               "points": 2
             },
             {
-              "id": 5,
-              "name": "J.Timber",
-              "photoCode": 445122,
-              "position": "DEF",
-              "club": "ARS",
-              "slot": 3,
-              "bench": false,
-              "yellowCards": 1,
-              "points": 1
-            },
-            {
               "id": 115,
               "name": "De Cuyper",
               "photoCode": 465730,
               "position": "DEF",
               "club": "BHA",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "points": 2
             },
@@ -6858,10 +6875,21 @@
               "photoCode": 522047,
               "position": "DEF",
               "club": "LEE",
-              "slot": 5,
+              "slot": 4,
               "bench": false,
               "cleanSheets": 1,
               "points": 6
+            },
+            {
+              "id": 5,
+              "name": "J.Timber",
+              "photoCode": 445122,
+              "position": "DEF",
+              "club": "ARS",
+              "slot": 5,
+              "bench": false,
+              "yellowCards": 1,
+              "points": 1
             },
             {
               "id": 154,
@@ -6875,26 +6903,18 @@
               "points": 3
             },
             {
-              "id": 367,
-              "name": "Gakpo",
-              "photoCode": 243298,
+              "id": 427,
+              "name": "Mbeumo",
+              "photoCode": 446008,
               "position": "MID",
-              "club": "LIV",
+              "club": "MUN",
               "slot": 7,
               "bench": false,
-              "points": 0
-            },
-            {
-              "id": 53,
-              "name": "Manzambi",
-              "photoCode": 614071,
-              "position": "MID",
-              "club": "AVL",
-              "slot": 8,
-              "bench": false,
+              "substitution": "in",
               "yellowCards": 1,
               "assists": 1,
-              "points": 4
+              "cleanSheets": 1,
+              "points": 5
             },
             {
               "id": 554,
@@ -6902,20 +6922,22 @@
               "photoCode": 439509,
               "position": "MID",
               "club": "ARS",
-              "slot": 9,
+              "slot": 8,
               "bench": false,
               "goals": 1,
               "points": 10
             },
             {
-              "id": 649,
-              "name": "Fernandez-Pardo",
-              "photoCode": 613221,
-              "position": "FWD",
-              "club": "NEW",
-              "slot": 10,
+              "id": 53,
+              "name": "Manzambi",
+              "photoCode": 614071,
+              "position": "MID",
+              "club": "AVL",
+              "slot": 9,
               "bench": false,
-              "points": 2
+              "yellowCards": 1,
+              "assists": 1,
+              "points": 4
             },
             {
               "id": 165,
@@ -6923,10 +6945,20 @@
               "photoCode": 475168,
               "position": "FWD",
               "club": "CHE",
-              "slot": 11,
+              "slot": 10,
               "bench": false,
               "goals": 1,
               "points": 5
+            },
+            {
+              "id": 649,
+              "name": "Fernandez-Pardo",
+              "photoCode": 613221,
+              "position": "FWD",
+              "club": "NEW",
+              "slot": 11,
+              "bench": false,
+              "points": 2
             },
             {
               "id": 566,
@@ -6949,17 +6981,15 @@
               "points": 0
             },
             {
-              "id": 427,
-              "name": "Mbeumo",
-              "photoCode": 446008,
+              "id": 367,
+              "name": "Gakpo",
+              "photoCode": 243298,
               "position": "MID",
-              "club": "MUN",
+              "club": "LIV",
               "slot": 14,
               "bench": true,
-              "yellowCards": 1,
-              "assists": 1,
-              "cleanSheets": 1,
-              "points": 5
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 499,
@@ -6984,8 +7014,8 @@
           "initials": "fb",
           "rank": 5,
           "lastRank": 4,
-          "total": 762,
-          "eventPoints": 39,
+          "total": 763,
+          "eventPoints": 40,
           "waiverPick": 1,
           "squad": [
             {
@@ -6999,24 +7029,15 @@
               "points": 2
             },
             {
-              "id": 114,
-              "name": "Boscagli",
-              "photoCode": 204120,
+              "id": 472,
+              "name": "Murillo",
+              "photoCode": 575476,
               "position": "DEF",
-              "club": "BHA",
+              "club": "NFO",
               "slot": 2,
               "bench": false,
-              "points": 0
-            },
-            {
-              "id": 8,
-              "name": "Calafiori",
-              "photoCode": 466075,
-              "position": "DEF",
-              "club": "ARS",
-              "slot": 3,
-              "bench": false,
-              "points": 0
+              "substitution": "in",
+              "points": 1
             },
             {
               "id": 580,
@@ -7024,9 +7045,29 @@
               "photoCode": 445087,
               "position": "DEF",
               "club": "LIV",
-              "slot": 4,
+              "slot": 3,
               "bench": false,
               "yellowCards": 1,
+              "points": 2
+            },
+            {
+              "id": 114,
+              "name": "Boscagli",
+              "photoCode": 204120,
+              "position": "DEF",
+              "club": "BHA",
+              "slot": 4,
+              "bench": false,
+              "points": 0
+            },
+            {
+              "id": 13,
+              "name": "Rice",
+              "photoCode": 204480,
+              "position": "MID",
+              "club": "ARS",
+              "slot": 5,
+              "bench": false,
               "points": 2
             },
             {
@@ -7035,31 +7076,10 @@
               "photoCode": 222531,
               "position": "MID",
               "club": "NFO",
-              "slot": 5,
+              "slot": 6,
               "bench": false,
               "goals": 1,
               "points": 9
-            },
-            {
-              "id": 13,
-              "name": "Rice",
-              "photoCode": 204480,
-              "position": "MID",
-              "club": "ARS",
-              "slot": 6,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 156,
-              "name": "Neto",
-              "photoCode": 247632,
-              "position": "MID",
-              "club": "CHE",
-              "slot": 7,
-              "bench": false,
-              "cleanSheets": 1,
-              "points": 3
             },
             {
               "id": 155,
@@ -7067,22 +7087,33 @@
               "photoCode": 448047,
               "position": "MID",
               "club": "MCI",
-              "slot": 8,
+              "slot": 7,
               "bench": false,
               "yellowCards": 1,
               "points": 0
             },
             {
-              "id": 346,
-              "name": "Calvert-Lewin",
-              "photoCode": 177815,
+              "id": 156,
+              "name": "Neto",
+              "photoCode": 247632,
+              "position": "MID",
+              "club": "CHE",
+              "slot": 8,
+              "bench": false,
+              "cleanSheets": 1,
+              "points": 3
+            },
+            {
+              "id": 138,
+              "name": "Kostoulas",
+              "photoCode": 647850,
               "position": "FWD",
-              "club": "LEE",
+              "club": "BHA",
               "slot": 9,
               "bench": false,
+              "yellowCards": 1,
               "goals": 1,
-              "cleanSheets": 1,
-              "points": 6
+              "points": 8
             },
             {
               "id": 167,
@@ -7097,16 +7128,16 @@
               "points": 7
             },
             {
-              "id": 138,
-              "name": "Kostoulas",
-              "photoCode": 647850,
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "photoCode": 177815,
               "position": "FWD",
-              "club": "BHA",
+              "club": "LEE",
               "slot": 11,
               "bench": false,
-              "yellowCards": 1,
               "goals": 1,
-              "points": 8
+              "cleanSheets": 1,
+              "points": 6
             },
             {
               "id": 28,
@@ -7120,14 +7151,15 @@
               "points": 6
             },
             {
-              "id": 472,
-              "name": "Murillo",
-              "photoCode": 575476,
+              "id": 8,
+              "name": "Calafiori",
+              "photoCode": 466075,
               "position": "DEF",
-              "club": "NFO",
+              "club": "ARS",
               "slot": 13,
               "bench": true,
-              "points": 1
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 356,
@@ -7776,7 +7808,7 @@
           "playerInDraftRank": 483,
           "playerOutDraftRank": 276,
           "playerInPoints": 61,
-          "playerOutPoints": 38,
+          "playerOutPoints": 40,
           "kind": "Waiver"
         },
         {
@@ -8384,7 +8416,7 @@
           "playerInDraftRank": 172,
           "playerOutDraftRank": 459,
           "playerInPoints": 37,
-          "playerOutPoints": 33,
+          "playerOutPoints": 35,
           "kind": "Waiver"
         },
         {
@@ -8484,7 +8516,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-31T02:46:35.220Z",
+      "updatedAt": "2026-12-31T14:37:36.836Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -8502,8 +8534,8 @@
           "initials": "AN",
           "rank": 1,
           "lastRank": 1,
-          "total": 919,
-          "eventPoints": 61,
+          "total": 925,
+          "eventPoints": 67,
           "waiverPick": 4,
           "squad": [
             {
@@ -8517,12 +8549,22 @@
               "points": 2
             },
             {
+              "id": 4,
+              "name": "Gabriel",
+              "photoCode": 226597,
+              "position": "DEF",
+              "club": "ARS",
+              "slot": 2,
+              "bench": false,
+              "points": 2
+            },
+            {
               "id": 504,
               "name": "Vuskovic",
               "photoCode": 610799,
               "position": "DEF",
               "club": "BHA",
-              "slot": 2,
+              "slot": 3,
               "bench": false,
               "points": 4
             },
@@ -8532,31 +8574,35 @@
               "photoCode": 17761,
               "position": "DEF",
               "club": "EVE",
-              "slot": 3,
+              "slot": 4,
               "bench": false,
               "cleanSheets": 1,
               "points": 8
             },
             {
-              "id": 4,
-              "name": "Gabriel",
-              "photoCode": 226597,
+              "id": 334,
+              "name": "Muharemović",
+              "photoCode": 522047,
               "position": "DEF",
-              "club": "ARS",
-              "slot": 4,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 480,
-              "name": "Gibbs-White",
-              "photoCode": 222531,
-              "position": "MID",
-              "club": "NFO",
+              "club": "LEE",
               "slot": 5,
               "bench": false,
+              "substitution": "in",
+              "cleanSheets": 1,
+              "points": 6
+            },
+            {
+              "id": 40,
+              "name": "Rogers",
+              "photoCode": 244850,
+              "position": "MID",
+              "club": "CHE",
+              "slot": 6,
+              "bench": false,
               "goals": 1,
-              "points": 9
+              "assists": 2,
+              "cleanSheets": 1,
+              "points": 16
             },
             {
               "id": 155,
@@ -8564,7 +8610,7 @@
               "photoCode": 448047,
               "position": "MID",
               "club": "MCI",
-              "slot": 6,
+              "slot": 7,
               "bench": false,
               "yellowCards": 1,
               "points": 0
@@ -8575,34 +8621,22 @@
               "photoCode": 494595,
               "position": "MID",
               "club": "LIV",
-              "slot": 7,
-              "bench": false,
-              "goals": 1,
-              "assists": 2,
-              "points": 16
-            },
-            {
-              "id": 40,
-              "name": "Rogers",
-              "photoCode": 244850,
-              "position": "MID",
-              "club": "CHE",
               "slot": 8,
               "bench": false,
               "goals": 1,
               "assists": 2,
-              "cleanSheets": 1,
               "points": 16
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "photoCode": 231747,
-              "position": "FWD",
-              "club": "CRY",
+              "id": 480,
+              "name": "Gibbs-White",
+              "photoCode": 222531,
+              "position": "MID",
+              "club": "NFO",
               "slot": 9,
               "bench": false,
-              "points": 0
+              "goals": 1,
+              "points": 9
             },
             {
               "id": 411,
@@ -8636,15 +8670,15 @@
               "points": 2
             },
             {
-              "id": 334,
-              "name": "Muharemović",
-              "photoCode": 522047,
-              "position": "DEF",
-              "club": "LEE",
+              "id": 223,
+              "name": "Mateta",
+              "photoCode": 231747,
+              "position": "FWD",
+              "club": "CRY",
               "slot": 13,
               "bench": true,
-              "cleanSheets": 1,
-              "points": 6
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 286,
@@ -8678,8 +8712,8 @@
           "initials": "FP",
           "rank": 2,
           "lastRank": 3,
-          "total": 815,
-          "eventPoints": 52,
+          "total": 822,
+          "eventPoints": 59,
           "waiverPick": 3,
           "squad": [
             {
@@ -8713,25 +8747,16 @@
               "points": 2
             },
             {
-              "id": 391,
-              "name": "Gvardiol",
-              "photoCode": 477424,
+              "id": 555,
+              "name": "Silva",
+              "photoCode": 483067,
               "position": "DEF",
-              "club": "MCI",
+              "club": "BOU",
               "slot": 4,
               "bench": false,
-              "points": 0
-            },
-            {
-              "id": 453,
-              "name": "Barnes",
-              "photoCode": 201666,
-              "position": "MID",
-              "club": "NEW",
-              "slot": 5,
-              "bench": false,
-              "goals": 2,
-              "points": 15
+              "substitution": "in",
+              "cleanSheets": 1,
+              "points": 9
             },
             {
               "id": 426,
@@ -8739,11 +8764,24 @@
               "photoCode": 141746,
               "position": "MID",
               "club": "MUN",
-              "slot": 6,
+              "slot": 5,
               "bench": false,
               "goals": 1,
               "cleanSheets": 1,
-              "points": 10
+              "points": 8
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "photoCode": 446008,
+              "position": "MID",
+              "club": "MUN",
+              "slot": 6,
+              "bench": false,
+              "yellowCards": 1,
+              "assists": 1,
+              "cleanSheets": 1,
+              "points": 5
             },
             {
               "id": 154,
@@ -8757,27 +8795,25 @@
               "points": 3
             },
             {
+              "id": 453,
+              "name": "Barnes",
+              "photoCode": 201666,
+              "position": "MID",
+              "club": "NEW",
+              "slot": 8,
+              "bench": false,
+              "goals": 2,
+              "points": 15
+            },
+            {
               "id": 124,
               "name": "Groß",
               "photoCode": 60307,
               "position": "MID",
               "club": "BHA",
-              "slot": 8,
-              "bench": false,
-              "assists": 1,
-              "points": 5
-            },
-            {
-              "id": 427,
-              "name": "Mbeumo",
-              "photoCode": 446008,
-              "position": "MID",
-              "club": "MUN",
               "slot": 9,
               "bench": false,
-              "yellowCards": 1,
               "assists": 1,
-              "cleanSheets": 1,
               "points": 5
             },
             {
@@ -8823,15 +8859,15 @@
               "points": 2
             },
             {
-              "id": 555,
-              "name": "Silva",
-              "photoCode": 483067,
+              "id": 391,
+              "name": "Gvardiol",
+              "photoCode": 477424,
               "position": "DEF",
-              "club": "BOU",
+              "club": "MCI",
               "slot": 14,
               "bench": true,
-              "cleanSheets": 1,
-              "points": 9
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 445,
@@ -9034,27 +9070,40 @@
           "initials": "DB",
           "rank": 4,
           "lastRank": 3,
-          "total": 795,
-          "eventPoints": 32,
+          "total": 801,
+          "eventPoints": 38,
           "waiverPick": 1,
           "squad": [
             {
-              "id": 384,
-              "name": "Donnarumma",
-              "photoCode": 204936,
+              "id": 385,
+              "name": "Trafford",
+              "photoCode": 432720,
               "position": "GK",
-              "club": "MCI",
+              "club": "LEE",
               "slot": 1,
               "bench": false,
+              "substitution": "in",
+              "cleanSheets": 1,
+              "points": 6
+            },
+            {
+              "id": 60,
+              "name": "Hill",
+              "photoCode": 463981,
+              "position": "DEF",
+              "club": "BOU",
+              "slot": 2,
+              "bench": false,
+              "yellowCards": 1,
               "points": 0
             },
             {
-              "id": 115,
-              "name": "De Cuyper",
-              "photoCode": 465730,
+              "id": 112,
+              "name": "Van Hecke",
+              "photoCode": 469142,
               "position": "DEF",
-              "club": "BHA",
-              "slot": 2,
+              "club": "TOT",
+              "slot": 3,
               "bench": false,
               "points": 2
             },
@@ -9064,30 +9113,30 @@
               "photoCode": 606702,
               "position": "DEF",
               "club": "LIV",
-              "slot": 3,
+              "slot": 4,
               "bench": false,
               "points": 1
             },
             {
-              "id": 112,
-              "name": "Van Hecke",
-              "photoCode": 469142,
+              "id": 115,
+              "name": "De Cuyper",
+              "photoCode": 465730,
               "position": "DEF",
-              "club": "TOT",
-              "slot": 4,
+              "club": "BHA",
+              "slot": 5,
               "bench": false,
               "points": 2
             },
             {
-              "id": 60,
-              "name": "Hill",
-              "photoCode": 463981,
-              "position": "DEF",
-              "club": "BOU",
-              "slot": 5,
+              "id": 236,
+              "name": "Dewsbury-Hall",
+              "photoCode": 215413,
+              "position": "MID",
+              "club": "EVE",
+              "slot": 6,
               "bench": false,
-              "yellowCards": 1,
-              "points": 0
+              "cleanSheets": 1,
+              "points": 3
             },
             {
               "id": 53,
@@ -9095,7 +9144,7 @@
               "photoCode": 614071,
               "position": "MID",
               "club": "AVL",
-              "slot": 6,
+              "slot": 7,
               "bench": false,
               "yellowCards": 1,
               "assists": 1,
@@ -9107,32 +9156,9 @@
               "photoCode": 204480,
               "position": "MID",
               "club": "ARS",
-              "slot": 7,
-              "bench": false,
-              "points": 2
-            },
-            {
-              "id": 236,
-              "name": "Dewsbury-Hall",
-              "photoCode": 215413,
-              "position": "MID",
-              "club": "EVE",
               "slot": 8,
               "bench": false,
-              "cleanSheets": 1,
-              "points": 3
-            },
-            {
-              "id": 138,
-              "name": "Kostoulas",
-              "photoCode": 647850,
-              "position": "FWD",
-              "club": "BHA",
-              "slot": 9,
-              "bench": false,
-              "yellowCards": 1,
-              "goals": 1,
-              "points": 8
+              "points": 2
             },
             {
               "id": 165,
@@ -9140,10 +9166,22 @@
               "photoCode": 475168,
               "position": "FWD",
               "club": "CHE",
-              "slot": 10,
+              "slot": 9,
               "bench": false,
               "goals": 1,
               "points": 5
+            },
+            {
+              "id": 138,
+              "name": "Kostoulas",
+              "photoCode": 647850,
+              "position": "FWD",
+              "club": "BHA",
+              "slot": 10,
+              "bench": false,
+              "yellowCards": 1,
+              "goals": 1,
+              "points": 8
             },
             {
               "id": 26,
@@ -9157,15 +9195,15 @@
               "points": 5
             },
             {
-              "id": 385,
-              "name": "Trafford",
-              "photoCode": 432720,
+              "id": 384,
+              "name": "Donnarumma",
+              "photoCode": 204936,
               "position": "GK",
-              "club": "LEE",
+              "club": "MCI",
               "slot": 12,
               "bench": true,
-              "cleanSheets": 1,
-              "points": 6
+              "substitution": "out",
+              "points": 0
             },
             {
               "id": 52,
@@ -10229,7 +10267,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-31T02:46:35.220Z",
+      "updatedAt": "2026-12-31T14:37:36.836Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -11830,8 +11868,17 @@
     },
     "18": {
       "A": {
-        "updatedAt": "2026-12-31T02:46:35.220Z",
+        "updatedAt": "2026-12-31T14:37:36.836Z",
         "teams": [
+          {
+            "id": 15016,
+            "name": "Pigui FC",
+            "manager": "Miguel Fernandes",
+            "division": "A",
+            "gameweekPoints": 60,
+            "totalPoints": 847,
+            "benchPoints": 16
+          },
           {
             "id": 16948,
             "name": "Mike’s Cold One",
@@ -11842,54 +11889,45 @@
             "benchPoints": 10
           },
           {
-            "id": 15016,
-            "name": "Pigui FC",
-            "manager": "Miguel Fernandes",
-            "division": "A",
-            "gameweekPoints": 57,
-            "totalPoints": 844,
-            "benchPoints": 19
-          },
-          {
             "id": 17374,
             "name": "Estripador de Cu’s",
             "manager": "Daniel Massano",
             "division": "A",
             "gameweekPoints": 50,
             "totalPoints": 839,
-            "benchPoints": 8
+            "benchPoints": 6
           },
           {
             "id": 15018,
             "name": "CHANGE NAME",
             "manager": "Diogo Costa",
             "division": "A",
-            "gameweekPoints": 46,
-            "totalPoints": 825,
-            "benchPoints": 5
+            "gameweekPoints": 50,
+            "totalPoints": 829,
+            "benchPoints": 1
           },
           {
             "id": 157661,
             "name": "GoncaBots",
             "manager": "Gonçalo Miranda",
             "division": "A",
-            "gameweekPoints": 34,
-            "totalPoints": 800,
-            "benchPoints": 8
+            "gameweekPoints": 35,
+            "totalPoints": 801,
+            "benchPoints": 7
           }
         ]
       },
       "B": {
-        "updatedAt": "2026-12-31T02:46:35.220Z",
+        "updatedAt": "2026-12-31T14:37:36.836Z",
         "teams": [
           {
             "id": 16602,
             "name": "TaGanhoFC",
             "manager": "Mauro Pereira",
             "division": "B",
-            "gameweekPoints": 50,
-            "totalPoints": 907,
-            "benchPoints": 14
+            "gameweekPoints": 58,
+            "totalPoints": 915,
+            "benchPoints": 6
           },
           {
             "id": 16076,
@@ -11905,32 +11943,32 @@
             "name": "Chelas City",
             "manager": "Tiago Ferreira",
             "division": "B",
-            "gameweekPoints": 29,
-            "totalPoints": 821,
-            "benchPoints": 10
+            "gameweekPoints": 30,
+            "totalPoints": 822,
+            "benchPoints": 7
           },
           {
             "id": 264049,
             "name": "CHINS FC",
             "manager": "João Crujo",
             "division": "B",
-            "gameweekPoints": 49,
-            "totalPoints": 776,
-            "benchPoints": 8
+            "gameweekPoints": 51,
+            "totalPoints": 778,
+            "benchPoints": 6
           },
           {
             "id": 39254,
             "name": "Los Majorettes",
             "manager": "Renato Major",
             "division": "B",
-            "gameweekPoints": 36,
-            "totalPoints": 746,
-            "benchPoints": 21
+            "gameweekPoints": 51,
+            "totalPoints": 761,
+            "benchPoints": 6
           }
         ]
       },
       "C": {
-        "updatedAt": "2026-12-31T02:46:35.220Z",
+        "updatedAt": "2026-12-31T14:37:36.836Z",
         "teams": [
           {
             "id": 313847,
@@ -11948,57 +11986,57 @@
             "division": "C",
             "gameweekPoints": 80,
             "totalPoints": 871,
-            "benchPoints": 6
+            "benchPoints": 4
           },
           {
             "id": 334163,
             "name": "Booh Cě Tá",
             "manager": "Joel Farinha",
             "division": "C",
-            "gameweekPoints": 30,
-            "totalPoints": 820,
-            "benchPoints": 7
+            "gameweekPoints": 32,
+            "totalPoints": 822,
+            "benchPoints": 5
           },
           {
             "id": 38169,
             "name": "Ninos",
             "manager": "Miguel Vilares",
             "division": "C",
-            "gameweekPoints": 41,
-            "totalPoints": 764,
-            "benchPoints": 9
+            "gameweekPoints": 46,
+            "totalPoints": 769,
+            "benchPoints": 4
           },
           {
             "id": 323019,
             "name": "Fredddd",
             "manager": "frederico belchior",
             "division": "C",
-            "gameweekPoints": 39,
-            "totalPoints": 762,
-            "benchPoints": 9
+            "gameweekPoints": 40,
+            "totalPoints": 763,
+            "benchPoints": 8
           }
         ]
       },
       "D": {
-        "updatedAt": "2026-12-31T02:46:35.220Z",
+        "updatedAt": "2026-12-31T14:37:36.836Z",
         "teams": [
           {
             "id": 130177,
             "name": "Imperial FC",
             "manager": "André Neto",
             "division": "D",
-            "gameweekPoints": 61,
-            "totalPoints": 919,
-            "benchPoints": 9
+            "gameweekPoints": 67,
+            "totalPoints": 925,
+            "benchPoints": 3
           },
           {
             "id": 50027,
             "name": "Grannies FC",
             "manager": "Filipe Pregal",
             "division": "D",
-            "gameweekPoints": 52,
-            "totalPoints": 815,
-            "benchPoints": 19
+            "gameweekPoints": 59,
+            "totalPoints": 822,
+            "benchPoints": 10
           },
           {
             "id": 50751,
@@ -12014,9 +12052,9 @@
             "name": "Boomxhakalaka",
             "manager": "Daniel Becker",
             "division": "D",
-            "gameweekPoints": 32,
-            "totalPoints": 795,
-            "benchPoints": 10
+            "gameweekPoints": 38,
+            "totalPoints": 801,
+            "benchPoints": 4
           }
         ]
       }
