@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2027-01-01T02:46:27.145Z",
+  "lastAttemptAt": "2027-01-01T15:00:37.042Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -3992,7 +3992,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2027-01-01T02:46:27.145Z",
+      "updatedAt": "2027-01-01T15:00:37.042Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -6431,7 +6431,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2027-01-01T02:46:27.145Z",
+      "updatedAt": "2027-01-01T15:00:37.042Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -8692,7 +8692,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2027-01-01T02:46:27.145Z",
+      "updatedAt": "2027-01-01T15:00:37.042Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -10523,7 +10523,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2027-01-01T02:46:27.145Z",
+      "updatedAt": "2027-01-01T15:00:37.042Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -12078,7 +12078,7 @@
     },
     "18": {
       "A": {
-        "updatedAt": "2027-01-01T02:46:27.145Z",
+        "updatedAt": "2027-01-01T15:00:37.042Z",
         "teams": [
           {
             "id": 15016,
@@ -12128,7 +12128,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2027-01-01T02:46:27.145Z",
+        "updatedAt": "2027-01-01T15:00:37.042Z",
         "teams": [
           {
             "id": 16602,
@@ -12178,7 +12178,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2027-01-01T02:46:27.145Z",
+        "updatedAt": "2027-01-01T15:00:37.042Z",
         "teams": [
           {
             "id": 313847,
@@ -12228,7 +12228,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2027-01-01T02:46:27.145Z",
+        "updatedAt": "2027-01-01T15:00:37.042Z",
         "teams": [
           {
             "id": 130177,
