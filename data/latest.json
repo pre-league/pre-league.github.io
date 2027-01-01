@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "lastAttemptAt": "2026-12-31T14:37:36.836Z",
+  "lastAttemptAt": "2027-01-01T02:46:27.145Z",
   "divisions": {
     "A": {
       "leagueId": 3887,
@@ -903,6 +903,134 @@
         }
       ],
       "transactions": [
+        {
+          "id": 29373327,
+          "teamId": 17374,
+          "gameweek": 19,
+          "playerInId": 86,
+          "playerOutId": 78,
+          "playerIn": "Lewis-Potter",
+          "playerOut": "Kroupi.Jr",
+          "playerInPhotoCode": 249231,
+          "playerOutPhotoCode": 560262,
+          "playerInDraftRank": 137,
+          "playerOutDraftRank": 22,
+          "playerInPoints": 78,
+          "playerOutPoints": 18,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29373325,
+          "teamId": 17374,
+          "gameweek": 19,
+          "playerInId": 8,
+          "playerOutId": 31,
+          "playerIn": "Calafiori",
+          "playerOut": "Konsa",
+          "playerInPhotoCode": 466075,
+          "playerOutPhotoCode": 199798,
+          "playerInDraftRank": 144,
+          "playerOutDraftRank": 463,
+          "playerInPoints": 65,
+          "playerOutPoints": 64,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29320075,
+          "teamId": 15016,
+          "gameweek": 19,
+          "playerInId": 515,
+          "playerOutId": 429,
+          "playerIn": "Maddison",
+          "playerOut": "Rashford",
+          "playerInPhotoCode": 172780,
+          "playerOutPhotoCode": 176297,
+          "playerInDraftRank": 52,
+          "playerOutDraftRank": 31,
+          "playerInPoints": 55,
+          "playerOutPoints": 44,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29320074,
+          "teamId": 15016,
+          "gameweek": 19,
+          "playerInId": 496,
+          "playerOutId": 661,
+          "playerIn": "Kinsky",
+          "playerOut": "Balcombe",
+          "playerInPhotoCode": 485055,
+          "playerOutPhotoCode": 235448,
+          "playerInDraftRank": 503,
+          "playerOutDraftRank": 650,
+          "playerInPoints": 74,
+          "playerOutPoints": 6,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29320073,
+          "teamId": 15016,
+          "gameweek": 19,
+          "playerInId": 599,
+          "playerOutId": 449,
+          "playerIn": "Elvedi",
+          "playerOut": "Hall",
+          "playerInPhotoCode": 173774,
+          "playerOutPhotoCode": 487838,
+          "playerInDraftRank": 581,
+          "playerOutDraftRank": 280,
+          "playerInPoints": 75,
+          "playerOutPoints": 82,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29320072,
+          "teamId": 15016,
+          "gameweek": 19,
+          "playerInId": 16,
+          "playerOutId": 68,
+          "playerIn": "Madueke",
+          "playerOut": "Tavernier",
+          "playerInPhotoCode": 248857,
+          "playerOutPhotoCode": 201658,
+          "playerInDraftRank": 46,
+          "playerOutDraftRank": 71,
+          "playerInPoints": 48,
+          "playerOutPoints": 87,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29320071,
+          "teamId": 15016,
+          "gameweek": 19,
+          "playerInId": 10,
+          "playerOutId": 9,
+          "playerIn": "White",
+          "playerOut": "Hincapie",
+          "playerInPhotoCode": 198869,
+          "playerOutPhotoCode": 448104,
+          "playerInDraftRank": 184,
+          "playerOutDraftRank": 153,
+          "playerInPoints": 60,
+          "playerOutPoints": 26,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29241281,
+          "teamId": 16948,
+          "gameweek": 19,
+          "playerInId": 167,
+          "playerOutId": 553,
+          "playerIn": "Delap",
+          "playerOut": "Isidor",
+          "playerInPhotoCode": 463034,
+          "playerOutPhotoCode": 437505,
+          "playerInDraftRank": 185,
+          "playerOutDraftRank": 167,
+          "playerInPoints": 63,
+          "playerOutPoints": 45,
+          "kind": "Waiver"
+        },
         {
           "id": 29103054,
           "teamId": 16948,
@@ -3864,7 +3992,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-31T14:37:36.836Z",
+      "updatedAt": "2027-01-01T02:46:27.145Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -4766,6 +4894,22 @@
         }
       ],
       "transactions": [
+        {
+          "id": 29838466,
+          "teamId": 16602,
+          "gameweek": 19,
+          "playerInId": 599,
+          "playerOutId": 534,
+          "playerIn": "Elvedi",
+          "playerOut": "Hume",
+          "playerInPhotoCode": 173774,
+          "playerOutPhotoCode": 487676,
+          "playerInDraftRank": 581,
+          "playerOutDraftRank": 460,
+          "playerInPoints": 75,
+          "playerOutPoints": 68,
+          "kind": "Free agent"
+        },
         {
           "id": 28873929,
           "teamId": 264049,
@@ -6287,7 +6431,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-31T14:37:36.836Z",
+      "updatedAt": "2027-01-01T02:46:27.145Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -7187,6 +7331,38 @@
         }
       ],
       "transactions": [
+        {
+          "id": 29303604,
+          "teamId": 259085,
+          "gameweek": 19,
+          "playerInId": 88,
+          "playerOutId": 502,
+          "playerIn": "Kayode",
+          "playerOut": "Robertson",
+          "playerInPhotoCode": 607464,
+          "playerOutPhotoCode": 122798,
+          "playerInDraftRank": 458,
+          "playerOutDraftRank": 483,
+          "playerInPoints": 66,
+          "playerOutPoints": 61,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29228578,
+          "teamId": 334163,
+          "gameweek": 19,
+          "playerInId": 429,
+          "playerOutId": 399,
+          "playerIn": "Rashford",
+          "playerOut": "Cherki",
+          "playerInPhotoCode": 176297,
+          "playerOutPhotoCode": 466052,
+          "playerInDraftRank": 31,
+          "playerOutDraftRank": 17,
+          "playerInPoints": 44,
+          "playerOutPoints": 63,
+          "kind": "Waiver"
+        },
         {
           "id": 28306730,
           "teamId": 313847,
@@ -8516,7 +8692,7 @@
           "kind": "Waiver"
         }
       ],
-      "updatedAt": "2026-12-31T14:37:36.836Z",
+      "updatedAt": "2027-01-01T02:46:27.145Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -9242,6 +9418,86 @@
         }
       ],
       "transactions": [
+        {
+          "id": 29792628,
+          "teamId": 50027,
+          "gameweek": 19,
+          "playerInId": 106,
+          "playerOutId": 271,
+          "playerIn": "Thiago",
+          "playerOut": "Muniz",
+          "playerInPhotoCode": 502500,
+          "playerOutPhotoCode": 244042,
+          "playerInDraftRank": 10,
+          "playerOutDraftRank": 193,
+          "playerInPoints": 63,
+          "playerOutPoints": 47,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29792627,
+          "teamId": 50027,
+          "gameweek": 19,
+          "playerInId": 599,
+          "playerOutId": 445,
+          "playerIn": "Elvedi",
+          "playerOut": "Thiaw",
+          "playerInPhotoCode": 173774,
+          "playerOutPhotoCode": 465642,
+          "playerInDraftRank": 581,
+          "playerOutDraftRank": 253,
+          "playerInPoints": 75,
+          "playerOutPoints": 56,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29454089,
+          "teamId": 131691,
+          "gameweek": 19,
+          "playerInId": 9,
+          "playerOutId": 8,
+          "playerIn": "Hincapie",
+          "playerOut": "Calafiori",
+          "playerInPhotoCode": 448104,
+          "playerOutPhotoCode": 466075,
+          "playerInDraftRank": 153,
+          "playerOutDraftRank": 144,
+          "playerInPoints": 26,
+          "playerOutPoints": 65,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29454088,
+          "teamId": 131691,
+          "gameweek": 19,
+          "playerInId": 368,
+          "playerOutId": 236,
+          "playerIn": "Szoboszlai",
+          "playerOut": "Dewsbury-Hall",
+          "playerInPhotoCode": 424876,
+          "playerOutPhotoCode": 215413,
+          "playerInDraftRank": 24,
+          "playerOutDraftRank": 36,
+          "playerInPoints": 78,
+          "playerOutPoints": 78,
+          "kind": "Waiver"
+        },
+        {
+          "id": 29270140,
+          "teamId": 50751,
+          "gameweek": 19,
+          "playerInId": 86,
+          "playerOutId": 214,
+          "playerIn": "Lewis-Potter",
+          "playerOut": "Kamada",
+          "playerInPhotoCode": 249231,
+          "playerOutPhotoCode": 209400,
+          "playerInDraftRank": 137,
+          "playerOutDraftRank": 292,
+          "playerInPoints": 78,
+          "playerOutPoints": 60,
+          "kind": "Waiver"
+        },
         {
           "id": 28550738,
           "teamId": 50027,
@@ -10267,7 +10523,7 @@
           "kind": "Free agent"
         }
       ],
-      "updatedAt": "2026-12-31T14:37:36.836Z",
+      "updatedAt": "2027-01-01T02:46:27.145Z",
       "source": "api",
       "stale": false,
       "gameweek": 18,
@@ -10275,6 +10531,7 @@
     }
   },
   "history": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -11868,7 +12125,7 @@
     },
     "18": {
       "A": {
-        "updatedAt": "2026-12-31T14:37:36.836Z",
+        "updatedAt": "2027-01-01T02:46:27.145Z",
         "teams": [
           {
             "id": 15016,
@@ -11918,7 +12175,7 @@
         ]
       },
       "B": {
-        "updatedAt": "2026-12-31T14:37:36.836Z",
+        "updatedAt": "2027-01-01T02:46:27.145Z",
         "teams": [
           {
             "id": 16602,
@@ -11968,7 +12225,7 @@
         ]
       },
       "C": {
-        "updatedAt": "2026-12-31T14:37:36.836Z",
+        "updatedAt": "2027-01-01T02:46:27.145Z",
         "teams": [
           {
             "id": 313847,
@@ -12018,7 +12275,7 @@
         ]
       },
       "D": {
-        "updatedAt": "2026-12-31T14:37:36.836Z",
+        "updatedAt": "2027-01-01T02:46:27.145Z",
         "teams": [
           {
             "id": 130177,
